@@ -1,0 +1,303 @@
+{
+ "source": "https://tftraits.com/traits/collab/",
+ "fetched": "2026-12-12",
+ "note": "Each game one group is Collab, plus Sona. Collab activates at 3 and 5.",
+ "groups": {
+  "1": [
+   "Taric",
+   "Camille",
+   "Ezreal",
+   "Senna",
+   "Tibbers",
+   "Dr Mundo"
+  ],
+  "2": [
+   "Gnar",
+   "Camille",
+   "Nasus",
+   "Shyvana",
+   "Yuumi"
+  ],
+  "3": [
+   "Kennen",
+   "Sett",
+   "Karthus",
+   "Bard",
+   "Evelynn",
+   "Twisted Fate"
+  ],
+  "4": [
+   "Lillia",
+   "Camille",
+   "Karthus",
+   "Braum",
+   "Aurora"
+  ],
+  "5": [
+   "Kayn",
+   "Taric",
+   "Renata Glasc",
+   "Bard",
+   "Shyvana"
+  ],
+  "6": [
+   "Gnar",
+   "Kennen",
+   "Gragas",
+   "Amumu",
+   "Aurora"
+  ],
+  "7": [
+   "Kayn",
+   "Varus",
+   "Illaoi",
+   "Karthus",
+   "Tibbers",
+   "Graves"
+  ],
+  "8": [
+   "Elise",
+   "Kayn",
+   "Karthus",
+   "Malzahar",
+   "Jhin"
+  ],
+  "9": [
+   "Sett",
+   "Yunara",
+   "Qiyana",
+   "Braum",
+   "Xayah"
+  ],
+  "10": [
+   "Gnar",
+   "Kennen",
+   "Ezreal",
+   "Renata Glasc",
+   "Evelynn",
+   "Locke"
+  ],
+  "11": [
+   "Kayn",
+   "Yunara",
+   "Nasus",
+   "Evelynn",
+   "Senna",
+   "Nunu"
+  ],
+  "12": [
+   "Gnar",
+   "Yunara",
+   "Gragas",
+   "Qiyana",
+   "Syndra",
+   "Vladimir"
+  ],
+  "13": [
+   "Varus",
+   "Zoe",
+   "Nasus",
+   "Bard",
+   "Draven"
+  ],
+  "14": [
+   "Elise",
+   "Gnar",
+   "Ezreal",
+   "Gragas",
+   "Qiyana",
+   "Jinx"
+  ],
+  "15": [
+   "Katarina",
+   "Lux",
+   "Renekton",
+   "Evelynn",
+   "KSante",
+   "Rell"
+  ],
+  "16": [
+   "Lillia",
+   "Illaoi",
+   "Renata Glasc",
+   "Briar",
+   "Mel"
+  ],
+  "17": [
+   "Katarina",
+   "Zoe",
+   "Gragas",
+   "Malzahar",
+   "Garen"
+  ],
+  "18": [
+   "Lillia",
+   "Sett",
+   "Renata Glasc",
+   "Draven",
+   "Jinx",
+   "Vi"
+  ],
+  "19": [
+   "Lillia",
+   "Ezreal",
+   "Renekton",
+   "Malzahar",
+   "Jinx",
+   "Zeri"
+  ],
+  "20": [
+   "Katarina",
+   "Yunara",
+   "Renekton",
+   "Draven",
+   "Ahri"
+  ],
+  "21": [
+   "Katarina",
+   "Taric",
+   "Karthus",
+   "Galio",
+   "Xayah"
+  ],
+  "22": [
+   "Sett",
+   "Zoe",
+   "Renata Glasc",
+   "Senna",
+   "Tibbers",
+   "Rell"
+  ],
+  "23": [
+   "Yunara",
+   "Zoe",
+   "Illaoi",
+   "KSante",
+   "Jhin"
+  ],
+  "24": [
+   "Varus",
+   "Lux",
+   "Renekton",
+   "Braum",
+   "Garen"
+  ],
+  "25": [
+   "Sett",
+   "Gragas",
+   "Karthus",
+   "Briar",
+   "Yuumi"
+  ],
+  "26": [
+   "Lillia",
+   "Lux",
+   "Qiyana",
+   "Bard",
+   "Yorick"
+  ],
+  "27": [
+   "Elise",
+   "Gragas",
+   "Renata Glasc",
+   "Draven",
+   "Graves"
+  ],
+  "28": [
+   "Gnar",
+   "Taric",
+   "Illaoi",
+   "Malzahar",
+   "Ahri"
+  ],
+  "29": [
+   "Katarina",
+   "Varus",
+   "Illaoi",
+   "Senna",
+   "Tibbers",
+   "Twisted Fate"
+  ],
+  "30": [
+   "Elise",
+   "Zoe",
+   "Nasus",
+   "Braum",
+   "Yone"
+  ],
+  "31": [
+   "Taric",
+   "Varus",
+   "Qiyana",
+   "Briar",
+   "Vayne",
+   "Miss Fortune"
+  ],
+  "32": [
+   "Lillia",
+   "Yunara",
+   "Ezreal",
+   "Galio",
+   "Garen"
+  ],
+  "33": [
+   "Gnar",
+   "Gragas",
+   "Renekton",
+   "KSante",
+   "Mel"
+  ],
+  "34": [
+   "Kennen",
+   "Karthus",
+   "Renekton",
+   "Draven",
+   "Yone"
+  ],
+  "35": [
+   "Sett",
+   "Varus",
+   "Nasus",
+   "Malzahar",
+   "Aurora"
+  ],
+  "36": [
+   "Kennen",
+   "Zoe",
+   "Lux",
+   "Evelynn",
+   "Galio",
+   "Dr Mundo"
+  ],
+  "37": [
+   "Katarina",
+   "Lillia",
+   "Karthus",
+   "Syndra",
+   "Jinx",
+   "Nunu"
+  ],
+  "38": [
+   "Kayn",
+   "Renata Glasc",
+   "Renekton",
+   "Braum",
+   "Evelynn",
+   "Dr Mundo"
+  ],
+  "39": [
+   "Zoe",
+   "Camille",
+   "Illaoi",
+   "Bard",
+   "Xayah"
+  ],
+  "40": [
+   "Elise",
+   "Karthus",
+   "Qiyana",
+   "KSante",
+   "Ahri"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "note": "Traits whose bonus reaches your whole team, not just their own members. The solver gives each active one a small bonus. Quotes are the trait text on tftraits.com. Add or remove traits freely; names must match set19.json.",
+ "traits": {
+  "Jazz": "For each active trait (except uniques), your team gains bonus Health and Damage Amp.",
+  "Heartsteel": "Heartsteel members grant your team bonuses.",
+  "R&B": "Your team takes 6% less damage from Abilities.",
+  "Illbeats": "Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix.",
+  "Arcanist": "Your team gains Ability Power, Arcanists gain more.",
+  "Bodyguard": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more.",
+  "Choreographer": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double.",
+  "Frontman": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast.",
+  "Prodigy": "Your team gains 1 Mana Regen. Prodigies gain more.",
+  "Swiftstriker": "Your team gains 10% Attack Speed. Swiftstrikers gain more every 2 seconds, up to 5 times."
+ }
+}

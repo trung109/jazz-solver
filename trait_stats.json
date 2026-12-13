@@ -1,0 +1,5094 @@
+{
+ "source": "https://tftraits.com/traits/",
+ "fetched": "2026-12-12",
+ "traits": {
+  "8-Bit": {
+   "siteName": "8-Bit",
+   "url": "https://tftraits.com/traits/8-bit/",
+   "description": "Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize. High Scores: 50000 80000 125000 175000 275000 500000 700000 1000000",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "High score prizes",
+     "note": "",
+     "columns": [
+      "High score",
+      "Prize"
+     ],
+     "rows": [
+      [
+       "50,000",
+       "x4 Gold"
+      ],
+      [
+       "80,000",
+       "Lesser Champion Duplicator x4 Gold"
+      ],
+      [
+       "125,000",
+       "random 5-cost champion random 4-cost champion"
+      ],
+      [
+       "175,000",
+       "Thief's Gloves"
+      ],
+      [
+       "275,000",
+       "random craftable item x2 Reforger"
+      ],
+      [
+       "500,000",
+       "Artifact Anvil"
+      ],
+      [
+       "700,000",
+       "Radiant Spear of Shojin Radiant Infinity Edge Radiant Deathblade Golden Item Remover"
+      ],
+      [
+       "1,000,000",
+       "x9 Champion Duplicator"
+      ]
+     ]
+    }
+   ]
+  },
+  "Arcanist": {
+   "siteName": "Arcanist",
+   "url": "https://tftraits.com/traits/arcanist/",
+   "description": "Your team gains Ability Power, Arcanists gain more.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "12% ap, 25% ap for Arcanists",
+     "stats": {
+      "Arcanist Ability Power": "25%",
+      "Non Arcanist Ability Power": "12%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "18% ap, 50% ap for Arcanists",
+     "stats": {
+      "Arcanist Ability Power": "50%",
+      "Non Arcanist Ability Power": "18%"
+     }
+    },
+    {
+     "units": 6,
+     "text": "30% ap, 75% ap for Arcanists",
+     "stats": {
+      "Arcanist Ability Power": "75%",
+      "Non Arcanist Ability Power": "30%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Arcanist Ability Power",
+       "0%",
+       "25%",
+       "50%",
+       "75%"
+      ],
+      [
+       "Non Arcanist Ability Power",
+       "0%",
+       "12%",
+       "18%",
+       "30%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Beach Pop": {
+   "siteName": "Beach Pop",
+   "url": "https://tftraits.com/traits/beach-pop/",
+   "description": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 2% Health every 3 seconds. Empowered Beach Pop champions gain Attack Speed and also regenerate Mana every 3 seconds.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "1 Instrument; 25% as, 5 mana",
+     "stats": {
+      "Attack Speed": "25%",
+      "Health Regen": "2%",
+      "Mana Regen": "5",
+      "Ocean Breeze After X Seconds": "10",
+      "Ocean Breeze Healing": "0%",
+      "Ocean Breeze Mana": "0",
+      "Regen Every X Seconds": "3",
+      "Attack Damage and Ability Power": "0",
+      "Armor Magic Resist": "0",
+      "Bongo Unique Every X Seconds": "8",
+      "Bongo Unique Knockup Duration": "1",
+      "Damage Amp": "0",
+      "Empower Every X Seconds": "0",
+      "Empowered Attack Damage Ability Power": "0",
+      "Maracas Unique Gold Percent": "4%",
+      "Max Health": "0",
+      "Number of Empowered Attacks": "0",
+      "Oceansong Multiplier": "1",
+      "Pan Flute Unique Every X Seconds": "5",
+      "Pan Flute Unique Start Number of Items": "1",
+      "Pan Flute Unique Trigger Number of Items": "1",
+      "Rainstick Unique Every X Seconds": "5",
+      "Rainstick Unique Over Duration": "3",
+      "Rainstick Unique Percent Increase": "5%",
+      "Rainstick Unique Percent Mana Gain": "15%",
+      "Steel Drums Unique Decay Duration": "15",
+      "Steel Drums Unique Start ARMR Gain": "200",
+      "Trait Level Multiplier": "1",
+      "Ukelele Unique Hex Range": "2",
+      "Ukelele Unique Over Duration": "4",
+      "Ukelele Unique Percent Max Health": "20%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "2 Instruments; 45% as, 9 mana",
+     "stats": {
+      "Attack Speed": "45%",
+      "Health Regen": "2%",
+      "Mana Regen": "9",
+      "Ocean Breeze After X Seconds": "10",
+      "Ocean Breeze Healing": "0%",
+      "Ocean Breeze Mana": "0",
+      "Regen Every X Seconds": "3",
+      "Attack Damage and Ability Power": "0",
+      "Armor Magic Resist": "0",
+      "Bongo Unique Every X Seconds": "8",
+      "Bongo Unique Knockup Duration": "1",
+      "Damage Amp": "0",
+      "Empower Every X Seconds": "0",
+      "Empowered Attack Damage Ability Power": "0",
+      "Maracas Unique Gold Percent": "4%",
+      "Max Health": "0",
+      "Number of Empowered Attacks": "0",
+      "Oceansong Multiplier": "1",
+      "Pan Flute Unique Every X Seconds": "5",
+      "Pan Flute Unique Start Number of Items": "1",
+      "Pan Flute Unique Trigger Number of Items": "1",
+      "Rainstick Unique Every X Seconds": "5",
+      "Rainstick Unique Over Duration": "3",
+      "Rainstick Unique Percent Increase": "5%",
+      "Rainstick Unique Percent Mana Gain": "15%",
+      "Steel Drums Unique Decay Duration": "15",
+      "Steel Drums Unique Start ARMR Gain": "200",
+      "Trait Level Multiplier": "1",
+      "Ukelele Unique Hex Range": "2",
+      "Ukelele Unique Over Duration": "4",
+      "Ukelele Unique Percent Max Health": "20%"
+     }
+    },
+    {
+     "units": 7,
+     "text": "AND every 10 seconds, an ocean breeze heals Beach Pop champions for 20% health and grants them 30 mana",
+     "stats": {
+      "Attack Speed": "45%",
+      "Health Regen": "2%",
+      "Mana Regen": "9",
+      "Ocean Breeze After X Seconds": "10",
+      "Ocean Breeze Healing": "20%",
+      "Ocean Breeze Mana": "30",
+      "Regen Every X Seconds": "3",
+      "Attack Damage and Ability Power": "0",
+      "Armor Magic Resist": "0",
+      "Bongo Unique Every X Seconds": "8",
+      "Bongo Unique Knockup Duration": "1",
+      "Damage Amp": "0",
+      "Empower Every X Seconds": "0",
+      "Empowered Attack Damage Ability Power": "0",
+      "Maracas Unique Gold Percent": "4%",
+      "Max Health": "0",
+      "Number of Empowered Attacks": "0",
+      "Oceansong Multiplier": "1",
+      "Pan Flute Unique Every X Seconds": "5",
+      "Pan Flute Unique Start Number of Items": "1",
+      "Pan Flute Unique Trigger Number of Items": "1",
+      "Rainstick Unique Every X Seconds": "5",
+      "Rainstick Unique Over Duration": "3",
+      "Rainstick Unique Percent Increase": "5%",
+      "Rainstick Unique Percent Mana Gain": "15%",
+      "Steel Drums Unique Decay Duration": "15",
+      "Steel Drums Unique Start ARMR Gain": "200",
+      "Trait Level Multiplier": "1",
+      "Ukelele Unique Hex Range": "2",
+      "Ukelele Unique Over Duration": "4",
+      "Ukelele Unique Percent Max Health": "20%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "3 units",
+      "5 units",
+      "7 units"
+     ],
+     "rows": [
+      [
+       "Attack Speed",
+       "0%",
+       "25%",
+       "45%",
+       "45%"
+      ],
+      [
+       "Health Regen",
+       "0%",
+       "2%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Mana Regen",
+       "0",
+       "5",
+       "9",
+       "9"
+      ],
+      [
+       "Ocean Breeze After X Seconds",
+       "0",
+       "10",
+       "10",
+       "10"
+      ],
+      [
+       "Ocean Breeze Healing",
+       "0%",
+       "0%",
+       "0%",
+       "20%"
+      ],
+      [
+       "Ocean Breeze Mana",
+       "0",
+       "0",
+       "0",
+       "30"
+      ],
+      [
+       "Regen Every X Seconds",
+       "0",
+       "3",
+       "3",
+       "3"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "3 units",
+      "5 units",
+      "7 units"
+     ],
+     "rows": [
+      [
+       "Attack Damage and Ability Power",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Armor Magic Resist",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Bongo Unique Every X Seconds",
+       "0",
+       "8",
+       "8",
+       "8"
+      ],
+      [
+       "Bongo Unique Knockup Duration",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Damage Amp",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Empower Every X Seconds",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Empowered Attack Damage Ability Power",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Maracas Unique Gold Percent",
+       "0%",
+       "4%",
+       "4%",
+       "4%"
+      ],
+      [
+       "Max Health",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Number of Empowered Attacks",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Oceansong Multiplier",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Pan Flute Unique Every X Seconds",
+       "0",
+       "5",
+       "5",
+       "5"
+      ],
+      [
+       "Pan Flute Unique Start Number of Items",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Pan Flute Unique Trigger Number of Items",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Rainstick Unique Every X Seconds",
+       "0",
+       "5",
+       "5",
+       "5"
+      ],
+      [
+       "Rainstick Unique Over Duration",
+       "0",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "Rainstick Unique Percent Increase",
+       "0%",
+       "5%",
+       "5%",
+       "5%"
+      ],
+      [
+       "Rainstick Unique Percent Mana Gain",
+       "0%",
+       "15%",
+       "15%",
+       "15%"
+      ],
+      [
+       "Steel Drums Unique Decay Duration",
+       "0",
+       "15",
+       "15",
+       "15"
+      ],
+      [
+       "Steel Drums Unique Start ARMR Gain",
+       "0",
+       "200",
+       "200",
+       "200"
+      ],
+      [
+       "Trait Level Multiplier",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Ukelele Unique Hex Range",
+       "0",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Ukelele Unique Over Duration",
+       "0",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Ukelele Unique Percent Max Health",
+       "0%",
+       "20%",
+       "20%",
+       "20%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Beat Master": {
+   "siteName": "Beat Master",
+   "url": "https://tftraits.com/traits/beat-master/",
+   "description": "At 50% Health, Rell mounts up and fully heals over 1.5 seconds.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Bodyguard": {
+   "siteName": "Bodyguard",
+   "url": "https://tftraits.com/traits/bodyguard/",
+   "description": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "22 armor mr",
+     "stats": {
+      "Non Bodyguard Defenses": "15",
+      "Bodyguard Defensees": "37"
+     }
+    },
+    {
+     "units": 4,
+     "text": "55 armor mr",
+     "stats": {
+      "Non Bodyguard Defenses": "15",
+      "Bodyguard Defensees": "70"
+     }
+    },
+    {
+     "units": 6,
+     "text": "105 armor mr",
+     "stats": {
+      "Non Bodyguard Defenses": "15",
+      "Bodyguard Defensees": "120"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Non Bodyguard Defenses",
+       "0",
+       "15",
+       "15",
+       "15"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Bodyguard Defensees",
+       "0",
+       "37",
+       "70",
+       "120"
+      ]
+     ]
+    }
+   ]
+  },
+  "Boy Band": {
+   "siteName": "Boy Band",
+   "url": "https://tftraits.com/traits/boy-band/",
+   "description": "Rakan is accompanied by 2 placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Choreographer": {
+   "siteName": "Choreographer",
+   "url": "https://tftraits.com/traits/choreographer/",
+   "description": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "150 Shield; 6%",
+     "stats": {
+      "Damage Amp": "6%",
+      "Shield": "150",
+      "Choreographer Percent Mult": "2",
+      "Dash Percent Health Triger": "0%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "225 Shield; 9%",
+     "stats": {
+      "Damage Amp": "9%",
+      "Shield": "225",
+      "Choreographer Percent Mult": "2",
+      "Dash Percent Health Triger": "0%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "375 Shield; 13%",
+     "stats": {
+      "Damage Amp": "13%",
+      "Shield": "375",
+      "Choreographer Percent Mult": "2",
+      "Dash Percent Health Triger": "0%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "550 Shield; 18%",
+     "stats": {
+      "Damage Amp": "18%",
+      "Shield": "550",
+      "Choreographer Percent Mult": "2",
+      "Dash Percent Health Triger": "50%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Damage Amp",
+       "6%",
+       "9%",
+       "13%",
+       "18%"
+      ],
+      [
+       "Shield",
+       "150",
+       "225",
+       "375",
+       "550"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Choreographer Percent Mult",
+       "2",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Dash Percent Health Triger",
+       "0%",
+       "0%",
+       "0%",
+       "50%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Classical": {
+   "siteName": "Classical",
+   "url": "https://tftraits.com/traits/classical/",
+   "description": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "8%; the Captivated deal 10% reduced damage.",
+     "stats": {
+      "Captivate Damage Reduction": "10%",
+      "Damage Amp From Captivating": "1%",
+      "Percent Captivate To Bench": "0%",
+      "Seconds Per Damage Amp": "6",
+      "Virtuoso Damage Amp": "8%",
+      "Virtuoso Heal": "0%",
+      "BLP Increase Per Miss": "3%",
+      "Damage Amp Tick Check Rate": "25%",
+      "Number of Virtuosos To Heal": "0"
+     }
+    },
+    {
+     "units": 4,
+     "text": "20%; the Captivated throw roses on death, healing a Classical champion for 10% health",
+     "stats": {
+      "Captivate Damage Reduction": "10%",
+      "Damage Amp From Captivating": "1%",
+      "Percent Captivate To Bench": "0%",
+      "Seconds Per Damage Amp": "6",
+      "Virtuoso Damage Amp": "20%",
+      "Virtuoso Heal": "10%",
+      "BLP Increase Per Miss": "3%",
+      "Damage Amp Tick Check Rate": "25%",
+      "Number of Virtuosos To Heal": "1"
+     }
+    },
+    {
+     "units": 6,
+     "text": "35%; the Captivated have a 15% chance to join your bench on death.",
+     "stats": {
+      "Captivate Damage Reduction": "10%",
+      "Damage Amp From Captivating": "1%",
+      "Percent Captivate To Bench": "15%",
+      "Seconds Per Damage Amp": "6",
+      "Virtuoso Damage Amp": "35%",
+      "Virtuoso Heal": "10%",
+      "BLP Increase Per Miss": "3%",
+      "Damage Amp Tick Check Rate": "25%",
+      "Number of Virtuosos To Heal": "1"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Captivate Damage Reduction",
+       "0%",
+       "10%",
+       "10%",
+       "10%"
+      ],
+      [
+       "Damage Amp From Captivating",
+       "0%",
+       "1%",
+       "1%",
+       "1%"
+      ],
+      [
+       "Percent Captivate To Bench",
+       "0%",
+       "0%",
+       "0%",
+       "15%"
+      ],
+      [
+       "Seconds Per Damage Amp",
+       "6",
+       "6",
+       "6",
+       "6"
+      ],
+      [
+       "Virtuoso Damage Amp",
+       "0%",
+       "8%",
+       "20%",
+       "35%"
+      ],
+      [
+       "Virtuoso Heal",
+       "0%",
+       "0%",
+       "10%",
+       "10%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "BLP Increase Per Miss",
+       "3%",
+       "3%",
+       "3%",
+       "3%"
+      ],
+      [
+       "Damage Amp Tick Check Rate",
+       "25%",
+       "25%",
+       "25%",
+       "25%"
+      ],
+      [
+       "Number of Virtuosos To Heal",
+       "0",
+       "0",
+       "1",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  "Collab": {
+   "siteName": "Collab",
+   "url": "https://tftraits.com/traits/collab/",
+   "description": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power. Every 7 inspirations during player combat, gain copies of Collab champions.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "12% ad ap",
+     "stats": {
+      "Collab Damage Instances To Trigger": "8",
+      "Collab Inspiration To Cash Number of": "7",
+      "Collab Inspired Attack Damage and Ability Power": "12%",
+      "Collab Inspired Percent Stat Bonus": "1"
+     }
+    },
+    {
+     "units": 5,
+     "text": "22% ad ap",
+     "stats": {
+      "Collab Damage Instances To Trigger": "8",
+      "Collab Inspiration To Cash Number of": "7",
+      "Collab Inspired Attack Damage and Ability Power": "22%",
+      "Collab Inspired Percent Stat Bonus": "1"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Collab champions by game",
+     "note": "Each game one of these 40 groups gains the Collab trait. Every group has the same chance (2.5%).",
+     "columns": [
+      "Group",
+      "Champions"
+     ],
+     "rows": [
+      [
+       "1",
+       "Taric Camille Ezreal Senna Tibbers Dr. Mundo"
+      ],
+      [
+       "2",
+       "Gnar Camille Nasus Shyvana Yuumi"
+      ],
+      [
+       "3",
+       "Kennen Sett Karthus Bard Evelynn Twisted Fate"
+      ],
+      [
+       "4",
+       "Lillia Camille Karthus Braum Aurora"
+      ],
+      [
+       "5",
+       "Kayn Taric Renata Glasc Bard Shyvana"
+      ],
+      [
+       "6",
+       "Gnar Kennen Gragas Amumu Aurora"
+      ],
+      [
+       "7",
+       "Kayn Varus Illaoi Karthus Tibbers Graves"
+      ],
+      [
+       "8",
+       "Elise Kayn Karthus Malzahar Jhin"
+      ],
+      [
+       "9",
+       "Sett Yunara Qiyana Braum Xayah"
+      ],
+      [
+       "10",
+       "Gnar Kennen Ezreal Renata Glasc Evelynn Locke"
+      ],
+      [
+       "11",
+       "Kayn Yunara Nasus Evelynn Senna Nunu & Willump"
+      ],
+      [
+       "12",
+       "Gnar Yunara Gragas Qiyana Syndra Vladimir"
+      ],
+      [
+       "13",
+       "Varus Zoe Nasus Bard Draven"
+      ],
+      [
+       "14",
+       "Elise Gnar Ezreal Gragas Qiyana Jinx"
+      ],
+      [
+       "15",
+       "Katarina Lux Renekton Evelynn K'Sante Rell"
+      ],
+      [
+       "16",
+       "Lillia Illaoi Renata Glasc Briar Mel"
+      ],
+      [
+       "17",
+       "Katarina Zoe Gragas Malzahar Garen"
+      ],
+      [
+       "18",
+       "Lillia Sett Renata Glasc Draven Jinx Vi"
+      ],
+      [
+       "19",
+       "Lillia Ezreal Renekton Malzahar Jinx Zeri"
+      ],
+      [
+       "20",
+       "Katarina Yunara Renekton Draven Ahri"
+      ],
+      [
+       "21",
+       "Katarina Taric Karthus Galio Xayah"
+      ],
+      [
+       "22",
+       "Sett Zoe Renata Glasc Senna Tibbers Rell"
+      ],
+      [
+       "23",
+       "Yunara Zoe Illaoi K'Sante Jhin"
+      ],
+      [
+       "24",
+       "Varus Lux Renekton Braum Garen"
+      ],
+      [
+       "25",
+       "Sett Gragas Karthus Briar Yuumi"
+      ],
+      [
+       "26",
+       "Lillia Lux Qiyana Bard Yorick"
+      ],
+      [
+       "27",
+       "Elise Gragas Renata Glasc Draven Graves"
+      ],
+      [
+       "28",
+       "Gnar Taric Illaoi Malzahar Ahri"
+      ],
+      [
+       "29",
+       "Katarina Varus Illaoi Senna Tibbers Twisted Fate"
+      ],
+      [
+       "30",
+       "Elise Zoe Nasus Braum Yone"
+      ],
+      [
+       "31",
+       "Taric Varus Qiyana Briar Vayne Miss Fortune"
+      ],
+      [
+       "32",
+       "Lillia Yunara Ezreal Galio Garen"
+      ],
+      [
+       "33",
+       "Gnar Gragas Renekton K'Sante Mel"
+      ],
+      [
+       "34",
+       "Kennen Karthus Renekton Draven Yone"
+      ],
+      [
+       "35",
+       "Sett Varus Nasus Malzahar Aurora"
+      ],
+      [
+       "36",
+       "Kennen Zoe Lux Evelynn Galio Dr. Mundo"
+      ],
+      [
+       "37",
+       "Katarina Lillia Karthus Syndra Jinx Nunu & Willump"
+      ],
+      [
+       "38",
+       "Kayn Renata Glasc Renekton Braum Evelynn Dr. Mundo"
+      ],
+      [
+       "39",
+       "Zoe Camille Illaoi Bard Xayah"
+      ],
+      [
+       "40",
+       "Elise Karthus Qiyana K'Sante Ahri"
+      ]
+     ]
+    },
+    {
+     "title": "Collab champion copies",
+     "note": "Every 7 inspirations during player combat you gain one of these.",
+     "columns": [
+      "Stage",
+      "Copies gained"
+     ],
+     "rows": [
+      [
+       "Stage 2",
+       "40% x2 random 1-cost Collab champion 32% random 2-cost Collab champion 18% random 1-cost Collab champion 10% random 3-cost Collab champion"
+      ],
+      [
+       "Stage 3",
+       "26% random 2-cost Collab champion 30% random 2-cost Collab champion random 1-cost Collab champion 25% random 3-cost Collab champion 18% x2 random 1-cost Collab champion 1% random 4-cost Collab champion"
+      ],
+      [
+       "Stage 4",
+       "35% random 3-cost Collab champion 1% random 3-cost Collab champion random 1-cost Collab champion 49% random 1-cost Collab champion random 2-cost Collab champion 4% random 4-cost Collab champion 10% x2 random 2-cost Collab champion 1% random 5-cost Collab champion"
+      ],
+      [
+       "Stage 5+",
+       "1% random 3-cost Collab champion random 2-cost Collab champion 28% random 4-cost Collab champion 29% x2 random 2-cost Collab champion 1% random 4-cost Collab champion random 1-cost Collab champion 39% random 3-cost Collab champion random 1-cost Collab champion 2% random 5-cost Collab champion"
+      ]
+     ]
+    },
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "3 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Collab Damage Instances To Trigger",
+       "8",
+       "8"
+      ],
+      [
+       "Collab Inspiration To Cash Number of",
+       "7",
+       "7"
+      ],
+      [
+       "Collab Inspired Attack Damage and Ability Power",
+       "12%",
+       "22%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "3 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Collab Inspired Percent Stat Bonus",
+       "1",
+       "1"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Collab Classic Dawnbringer",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Damage Amp Percent",
+       "10%"
+      ],
+      [
+       "Heal Amount Percent",
+       "30%"
+      ],
+      [
+       "Heal Duration",
+       "2"
+      ],
+      [
+       "Heal Tick Period",
+       "25%"
+      ],
+      [
+       "Heal Trigger Percent",
+       "50%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Composer": {
+   "siteName": "Composer",
+   "url": "https://tftraits.com/traits/composer/",
+   "description": "Mystical Instruments can appear in your Shop. There is one of each rarity. For each one you have, your team gains 3% Ability Power. Malzahar gains double. If he has dealt 60000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Country": {
+   "siteName": "Country",
+   "url": "https://tftraits.com/traits/country/",
+   "description": "Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Disco": {
+   "siteName": "Disco",
+   "url": "https://tftraits.com/traits/disco/",
+   "description": "Your team heals for 0.8% max Health per second. Enter Disco Fever after casting 6 times, granting your team 125% Attack Speed.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "EDM": {
+   "siteName": "EDM",
+   "url": "https://tftraits.com/traits/edm/",
+   "description": "",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "EDM Abilities become harder, better, faster, and stronger.",
+     "stats": {
+      "Upgrade Ability": "1"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units"
+     ],
+     "rows": [
+      [
+       "Upgrade Ability",
+       "0",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  "Emo": {
+   "siteName": "Emo",
+   "url": "https://tftraits.com/traits/emo/",
+   "description": "Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Encore": {
+   "siteName": "Encore",
+   "url": "https://tftraits.com/traits/encore/",
+   "description": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "25% effectiveness",
+     "stats": {
+      "Recast Effectiveness": "25%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "50% effectiveness",
+     "stats": {
+      "Recast Effectiveness": "50%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Recast Effectiveness",
+       "0%",
+       "25%",
+       "50%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Freestyle": {
+   "siteName": "Freestyle",
+   "url": "https://tftraits.com/traits/freestyle/",
+   "description": "Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Frontman": {
+   "siteName": "Frontman",
+   "url": "https://tftraits.com/traits/frontman/",
+   "description": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "15% health, increased to 25% health",
+     "stats": {
+      "Ally Max Health": "100",
+      "Titan Post Cast": "25%",
+      "Titan Pre Cast": "15%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "22% health, increased to 40% health",
+     "stats": {
+      "Ally Max Health": "100",
+      "Titan Post Cast": "40%",
+      "Titan Pre Cast": "22%"
+     }
+    },
+    {
+     "units": 6,
+     "text": "35% health, increased to 60% health",
+     "stats": {
+      "Ally Max Health": "100",
+      "Titan Post Cast": "60%",
+      "Titan Pre Cast": "35%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Ally Max Health",
+       "100",
+       "100",
+       "100",
+       "100"
+      ],
+      [
+       "Titan Post Cast",
+       "0%",
+       "25%",
+       "40%",
+       "60%"
+      ],
+      [
+       "Titan Pre Cast",
+       "0%",
+       "15%",
+       "22%",
+       "35%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Goth": {
+   "siteName": "Goth",
+   "url": "https://tftraits.com/traits/goth/",
+   "description": "The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Gu Feng": {
+   "siteName": "Gu Feng",
+   "url": "https://tftraits.com/traits/gu-feng/",
+   "description": "Gu Feng champions gain stats, scaling with your player level.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "2% ad ap and 2 armor mr per level.",
+     "stats": {
+      "Heavenscale Health Percent": "0%",
+      "Heavenscale Stats": "2",
+      "Finale Xayah Feather Damage": "500",
+      "Heavenscale Units Bonus Percent": "0",
+      "Level11 XP": "999",
+      "Time Left In Phase To Open Ultimatum": "3",
+      "XP Per Stage": "0"
+     }
+    },
+    {
+     "units": 3,
+     "text": "and 2% health per level.",
+     "stats": {
+      "Heavenscale Health Percent": "2%",
+      "Heavenscale Stats": "2",
+      "Finale Xayah Feather Damage": "500",
+      "Heavenscale Units Bonus Percent": "0",
+      "Level11 XP": "999",
+      "Time Left In Phase To Open Ultimatum": "3",
+      "XP Per Stage": "0"
+     }
+    },
+    {
+     "units": 4,
+     "text": "Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11.",
+     "stats": {
+      "Heavenscale Health Percent": "2%",
+      "Heavenscale Stats": "2",
+      "Finale Xayah Feather Damage": "500",
+      "Heavenscale Units Bonus Percent": "0",
+      "Level11 XP": "999",
+      "Time Left In Phase To Open Ultimatum": "3",
+      "XP Per Stage": "0"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Heavenscale Health Percent",
+       "0%",
+       "0%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Heavenscale Stats",
+       "0",
+       "2",
+       "2",
+       "2"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Finale Xayah Feather Damage",
+       "500",
+       "500",
+       "500",
+       "500"
+      ],
+      [
+       "Heavenscale Units Bonus Percent",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Level11 XP",
+       "999",
+       "999",
+       "999",
+       "999"
+      ],
+      [
+       "Time Left In Phase To Open Ultimatum",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "XP Per Stage",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Gu Feng Heavenly Prayer",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Other Damage Amp",
+       "0"
+      ],
+      [
+       "Tank Durability",
+       "0"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Gu Feng Dangerous Item Composite",
+     "note": "",
+     "columns": [
+      "",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "Base Ability Power",
+       "20%",
+       "20%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Base Attack Damage",
+       "20%",
+       "20%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Base Mana Regen",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "Base Omnivamp",
+       "15%",
+       "15%",
+       "15%",
+       "15%"
+      ],
+      [
+       "Base Per Kill XP",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Base Win XP",
+       "4",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Consecutive Losses Before Eat",
+       "2",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Damage Amp",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Durability",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Eat Damage",
+       "100",
+       "100",
+       "100",
+       "100"
+      ],
+      [
+       "Finale Per Kill XP",
+       "15",
+       "15",
+       "15",
+       "15"
+      ],
+      [
+       "Finale Win XP",
+       "200",
+       "200",
+       "200",
+       "200"
+      ],
+      [
+       "Finale Xayah Feather Damage",
+       "500",
+       "500",
+       "500",
+       "500"
+      ],
+      [
+       "Health Consume Increment",
+       "-1",
+       "-1",
+       "-1",
+       "-1"
+      ],
+      [
+       "Heavenscale Health Percent",
+       "0%",
+       "0%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Heavenscale Stats",
+       "0",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Heavenscale Units Bonus Percent",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Level11 XP",
+       "999",
+       "999",
+       "999",
+       "999"
+      ],
+      [
+       "Player Health XP Percent",
+       "20%",
+       "20%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Time Left In Phase To Open Ultimatum",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "XP Bonus For Health Consume",
+       "-1",
+       "-1",
+       "-1",
+       "-1"
+      ],
+      [
+       "XP Per Stage",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Gu Feng Dangerous Item",
+     "note": "",
+     "columns": [
+      "",
+      "0",
+      "3"
+     ],
+     "rows": [
+      [
+       "Base Ability Power",
+       "20%",
+       "20%"
+      ],
+      [
+       "Base Attack Damage",
+       "20%",
+       "20%"
+      ],
+      [
+       "Base Mana Regen",
+       "3",
+       "3"
+      ],
+      [
+       "Base Omnivamp",
+       "15%",
+       "15%"
+      ],
+      [
+       "Base Per Kill XP",
+       "1",
+       "1"
+      ],
+      [
+       "Base Win XP",
+       "4",
+       "4"
+      ],
+      [
+       "Consecutive Losses Before Eat",
+       "2",
+       "2"
+      ],
+      [
+       "Damage Amp",
+       "0",
+       "0"
+      ],
+      [
+       "Durability",
+       "0",
+       "0"
+      ],
+      [
+       "Eat Damage",
+       "100",
+       "100"
+      ],
+      [
+       "Finale Per Kill XP",
+       "15",
+       "15"
+      ],
+      [
+       "Finale Win XP",
+       "200",
+       "200"
+      ],
+      [
+       "Health Consume Increment",
+       "-1",
+       "-1"
+      ],
+      [
+       "Player Health XP Percent",
+       "20%",
+       "20%"
+      ],
+      [
+       "XP Bonus For Health Consume",
+       "-1",
+       "-1"
+      ]
+     ]
+    }
+   ]
+  },
+  "Heartsteel": {
+   "siteName": "Heartsteel",
+   "url": "https://tftraits.com/traits/heartsteel/",
+   "description": "Sett: 75 health Kayn: 7% ad Ezreal: 10% crit K'Sante: 8 armor mr Alune: 7% ap Yone: 5% omnivamp Aphelios: 6% as Emblem: 3% Sona: 5% increased Healing/Shielding",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "Heartsteel members grant your team bonuses.",
+     "stats": {}
+    },
+    {
+     "units": 3,
+     "text": "Choose a Bias, empowering their Ability.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "Choose a 2nd Bias.",
+     "stats": {}
+    },
+    {
+     "units": 7,
+     "text": "Heartsteel champions gain an additional 120% of active Heartsteel bonuses.",
+     "stats": {}
+    },
+    {
+     "units": 7,
+     "text": "Heartsteel champions gain an additional 120% of active Heartsteel bonuses. Prismatic: Buckle up—HEARTSTEEL IS BACK!",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "Heartsteel extras",
+     "note": "",
+     "columns": [
+      "Name",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Bias Selector #1",
+       "Use on a Heartsteel champion to make them your Bias and improve their Ability. {Set19.Trait.Heartsteel.Selected.Selected1Tooltip}"
+      ],
+      [
+       "Bias Selector #2",
+       "Use on another Heartsteel member to improve their Ability. {Set19.Trait.Heartsteel.Selected.Selected2Tooltip}"
+      ]
+     ]
+    },
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "Tier 4"
+     ],
+     "rows": [
+      [
+       "Alune Ability Power",
+       "7%",
+       "7%",
+       "7%",
+       "7%"
+      ],
+      [
+       "Aphelios Attack Speed",
+       "6%",
+       "6%",
+       "6%",
+       "6%"
+      ],
+      [
+       "Emblem Durability",
+       "3%",
+       "3%",
+       "3%",
+       "3%"
+      ],
+      [
+       "Ezreal Crit Chance",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ],
+      [
+       "K Sante Armor Magic Resist",
+       "8",
+       "8",
+       "8",
+       "8"
+      ],
+      [
+       "Kayn Attack Damage",
+       "7%",
+       "7%",
+       "7%",
+       "7%"
+      ],
+      [
+       "Sett Health",
+       "75",
+       "75",
+       "75",
+       "75"
+      ],
+      [
+       "Sona Heal Shield Power",
+       "5%",
+       "5%",
+       "5%",
+       "5%"
+      ],
+      [
+       "Yone Omnivamp",
+       "5%",
+       "5%",
+       "5%",
+       "5%"
+      ]
+     ]
+    },
+    {
+     "title": "Heartsteel Prismatic Quest",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Attack Damage and Ability Power Reward",
+       "10"
+      ],
+      [
+       "Armor Magic Resist Reward",
+       "10"
+      ],
+      [
+       "Damage Mitigated Req",
+       "130000"
+      ],
+      [
+       "Health Healed Req",
+       "32000"
+      ],
+      [
+       "Health Reward",
+       "50"
+      ],
+      [
+       "Magic Damage Dealt Req",
+       "75000"
+      ],
+      [
+       "Magic Resist Reward",
+       "10"
+      ],
+      [
+       "Number of Bias Req",
+       "7"
+      ],
+      [
+       "Physical Damage Dealt Req",
+       "125000"
+      ],
+      [
+       "Req Heartsteel Fielded",
+       "7"
+      ],
+      [
+       "Required Trait Level For Progress",
+       "4"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "Tier 4"
+     ],
+     "rows": [
+      [
+       "Number of Biases",
+       "0",
+       "1",
+       "2",
+       "2"
+      ],
+      [
+       "Prismatic Bonus Attack Damage and Ability Power",
+       "75%",
+       "75%",
+       "75%",
+       "75%"
+      ],
+      [
+       "Prismatic Bonus ARMR",
+       "75",
+       "75",
+       "75",
+       "75"
+      ],
+      [
+       "Prismatic Bonus Attack Speed",
+       "50%",
+       "50%",
+       "50%",
+       "50%"
+      ],
+      [
+       "Prismatic Car Hit Max Health Damage",
+       "40%",
+       "40%",
+       "40%",
+       "40%"
+      ],
+      [
+       "Stan Percent Increase",
+       "0",
+       "0",
+       "0",
+       "20%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Hitmaker": {
+   "siteName": "Hitmaker",
+   "url": "https://tftraits.com/traits/hitmaker/",
+   "description": "Hitmakers gain 12% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "1 Big Shot, 20% ad",
+     "stats": {
+      "Base Attack Damage": "12%",
+      "Bonus Attack Damage": "20%",
+      "Number of Hitmakers": "1",
+      "Top Hit Maker Percent Scale Increase": "10%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "2 Big Shots, 40% ad",
+     "stats": {
+      "Base Attack Damage": "12%",
+      "Bonus Attack Damage": "40%",
+      "Number of Hitmakers": "2",
+      "Top Hit Maker Percent Scale Increase": "10%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Base Attack Damage",
+       "0%",
+       "12%",
+       "12%"
+      ],
+      [
+       "Bonus Attack Damage",
+       "0%",
+       "20%",
+       "40%"
+      ],
+      [
+       "Number of Hitmakers",
+       "0",
+       "1",
+       "2"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Top Hit Maker Percent Scale Increase",
+       "0",
+       "10%",
+       "10%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Hype Man": {
+   "siteName": "Hype Man",
+   "url": "https://tftraits.com/traits/hype-man/",
+   "description": "Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "Unique",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Hyperpop": {
+   "siteName": "Hyperpop",
+   "url": "https://tftraits.com/traits/hyperpop/",
+   "description": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown. Each time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "100 health, 10% as",
+     "stats": {
+      "Base Attack Speed": "10%",
+      "Base Health": "100",
+      "Hype Mult": "1",
+      "Attack Speed Per Hype Level": "3%",
+      "Flat Health Per Hype Level": "30",
+      "Percent Increase Per Level": "0",
+      "Takedown Timer": "50%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "150 health, 15% as, 1.5x Hype",
+     "stats": {
+      "Base Attack Speed": "15%",
+      "Base Health": "150",
+      "Hype Mult": "1.5",
+      "Attack Speed Per Hype Level": "4%",
+      "Flat Health Per Hype Level": "40",
+      "Percent Increase Per Level": "0",
+      "Takedown Timer": "50%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "200 health, 20% as, 2.5x Hype",
+     "stats": {
+      "Base Attack Speed": "20%",
+      "Base Health": "200",
+      "Hype Mult": "2.5",
+      "Attack Speed Per Hype Level": "5%",
+      "Flat Health Per Hype Level": "50",
+      "Percent Increase Per Level": "0",
+      "Takedown Timer": "50%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "350 health, 33% as, 3x Hype",
+     "stats": {
+      "Base Attack Speed": "33%",
+      "Base Health": "350",
+      "Hype Mult": "3",
+      "Attack Speed Per Hype Level": "6%",
+      "Flat Health Per Hype Level": "60",
+      "Percent Increase Per Level": "0",
+      "Takedown Timer": "50%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Hype Level rewards",
+     "note": "",
+     "columns": [
+      "Hype Level",
+      "Hype",
+      "Reward"
+     ],
+     "rows": [
+      [
+       "1",
+       "5",
+       "Gold"
+      ],
+      [
+       "2",
+       "15",
+       "Tiny Champion Duplicator"
+      ],
+      [
+       "3",
+       "50",
+       "x2 Gold"
+      ],
+      [
+       "4",
+       "100",
+       "x3 Gold"
+      ],
+      [
+       "5",
+       "200",
+       "Tiny Champion Duplicator Gold"
+      ],
+      [
+       "6",
+       "350",
+       "one of ★★ Elise ★★ Sett ★★ Zoe ★★ Yunara x2 Renekton x2 Illaoi x2 Lucian x2 Karthus"
+      ],
+      [
+       "7",
+       "450",
+       "random component"
+      ],
+      [
+       "8",
+       "600",
+       "x9 Gold"
+      ],
+      [
+       "9",
+       "750",
+       "one of Ahri Garen Xayah Locke Shyvana"
+      ],
+      [
+       "10",
+       "900",
+       "x3 Gold Component Anvil"
+      ],
+      [
+       "11",
+       "1050",
+       "one of Ahri Garen Xayah Locke Shyvana one of Dr. Mundo Miss Fortune Nidalee Nunu & Willump Rell Twisted Fate Vi Zeri"
+      ],
+      [
+       "12",
+       "1300",
+       "x2 random component"
+      ],
+      [
+       "13",
+       "1600",
+       "one of Arcanist Emblem Choreographer Emblem Frontman Emblem Hitmaker Emblem Swiftstriker Emblem"
+      ],
+      [
+       "14",
+       "2050",
+       "one of Dr. Mundo Miss Fortune Nidalee Nunu & Willump Rell Twisted Fate Vi Zeri one of Dr. Mundo Miss Fortune Nidalee Nunu & Willump Rell Twisted Fate Vi Zeri"
+      ],
+      [
+       "15",
+       "2400",
+       "Artifact Anvil"
+      ],
+      [
+       "16",
+       "2650",
+       "x50 Gold"
+      ],
+      [
+       "19",
+       "3750",
+       "Hyperpop Radiant Finale x80 Gold x2 Tactician's Crown"
+      ]
+     ]
+    },
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Base Attack Speed",
+       "0%",
+       "10%",
+       "15%",
+       "20%",
+       "33%"
+      ],
+      [
+       "Base Health",
+       "0",
+       "100",
+       "150",
+       "200",
+       "350"
+      ],
+      [
+       "Hype Mult",
+       "0",
+       "1",
+       "1.5",
+       "2.5",
+       "3"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Attack Speed Per Hype Level",
+       "0%",
+       "3%",
+       "4%",
+       "5%",
+       "6%"
+      ],
+      [
+       "Flat Health Per Hype Level",
+       "0",
+       "30",
+       "40",
+       "50",
+       "60"
+      ],
+      [
+       "Percent Increase Per Level",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Takedown Timer",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Hyperpop Composite",
+     "note": "",
+     "columns": [
+      "",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "15",
+      "50",
+      "100",
+      "200",
+      "350",
+      "450",
+      "600",
+      "750",
+      "900",
+      "1050",
+      "1300",
+      "1600",
+      "2050",
+      "2400",
+      "2650",
+      "2900",
+      "3300",
+      "3750"
+     ],
+     "rows": [
+      [
+       "1 Star Points",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "2 Star Points",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6",
+       "6"
+      ],
+      [
+       "3 Star Points",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12",
+       "12"
+      ],
+      [
+       "4 Star Points",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40",
+       "40"
+      ],
+      [
+       "Attack Speed Per Hype Level",
+       "0%",
+       "3%",
+       "4%",
+       "5%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%",
+       "6%"
+      ],
+      [
+       "Base Attack Speed",
+       "0%",
+       "10%",
+       "15%",
+       "20%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%",
+       "33%"
+      ],
+      [
+       "Base Health",
+       "0",
+       "100",
+       "150",
+       "200",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350",
+       "350"
+      ],
+      [
+       "Flat Health Per Hype Level",
+       "0",
+       "30",
+       "40",
+       "50",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60",
+       "60"
+      ],
+      [
+       "Hype Mult",
+       "0",
+       "1",
+       "1.5",
+       "2.5",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "Kills Per Point",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Percent Increase Per Level",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Points Per Level",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19"
+      ],
+      [
+       "Takedown Timer",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%",
+       "50%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Illbeats": {
+   "siteName": "Illbeats",
+   "url": "https://tftraits.com/traits/illbeats/",
+   "description": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "10 Decibels",
+     "stats": {
+      "Remix": "10",
+      "Selfless Stat Mult": "50%",
+      "Stat Mult": "1",
+      "Max Remix Per Channel": "10",
+      "Stacks Per Slider Tick": "1"
+     }
+    },
+    {
+     "units": 3,
+     "text": "16 Decibels",
+     "stats": {
+      "Remix": "16",
+      "Selfless Stat Mult": "50%",
+      "Stat Mult": "1",
+      "Max Remix Per Channel": "10",
+      "Stacks Per Slider Tick": "1"
+     }
+    },
+    {
+     "units": 4,
+     "text": "18 Decibels. The mix is 50% stronger.",
+     "stats": {
+      "Remix": "18",
+      "Selfless Stat Mult": "50%",
+      "Stat Mult": "1.5",
+      "Max Remix Per Channel": "10",
+      "Stacks Per Slider Tick": "1"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Remix",
+       "10",
+       "16",
+       "18"
+      ],
+      [
+       "Selfless Stat Mult",
+       "50%",
+       "50%",
+       "50%"
+      ],
+      [
+       "Stat Mult",
+       "1",
+       "1",
+       "1.5"
+      ]
+     ]
+    },
+    {
+     "title": "Illbeats Mixer: what each Decibel adds",
+     "note": "",
+     "columns": [
+      "",
+      "Decibel 1",
+      "Decibel 2",
+      "Decibel 3",
+      "Decibel 4",
+      "Decibel 5",
+      "Decibel 6",
+      "Decibel 7",
+      "Decibel 8",
+      "Decibel 9",
+      "Decibel 10"
+     ],
+     "rows": [
+      [
+       "Attack Damage",
+       "3.5%",
+       "3.5%",
+       "3.2%",
+       "3.2%",
+       "2.8%",
+       "2.8%",
+       "2.5%",
+       "2.5%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Ability Power",
+       "3.2%",
+       "3.2%",
+       "3%",
+       "3%",
+       "2.5%",
+       "2.5%",
+       "2.3%",
+       "2.3%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Health",
+       "1.8%",
+       "1.8%",
+       "1.6%",
+       "1.6%",
+       "1.6%",
+       "1.6%",
+       "1.6%",
+       "1.6%",
+       "1.4%",
+       "1.4%"
+      ],
+      [
+       "Gold chance",
+       "2%",
+       "2%",
+       "2%",
+       "2%",
+       "2%",
+       "2%",
+       "1.6%",
+       "1.6%",
+       "1.4%",
+       "1.4%"
+      ]
+     ]
+    },
+    {
+     "title": "Illbeats gold by stage",
+     "note": "",
+     "columns": [
+      "",
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4",
+      "Stage 5",
+      "Stage 6",
+      "Stage 7",
+      "Stage 8",
+      "Stage 9"
+     ],
+     "rows": [
+      [
+       "Gold per kill",
+       "1",
+       "1",
+       "1",
+       "2",
+       "2",
+       "3",
+       "4",
+       "6",
+       "6"
+      ],
+      [
+       "Seconds to get the takedown",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Max Remix Per Channel",
+       "10",
+       "10",
+       "10"
+      ],
+      [
+       "Stacks Per Slider Tick",
+       "1",
+       "1",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  "Indie": {
+   "siteName": "Indie",
+   "url": "https://tftraits.com/traits/indie/",
+   "description": "After combat, Seraphine attracts new followers, granting you a random champion. When you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. After 3-starring 4 champions, she becomes a Superstar!",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "Subscriber rewards",
+     "note": "",
+     "columns": [
+      "Reward",
+      "Loot"
+     ],
+     "rows": [
+      [
+       "First",
+       "Lesser Champion Duplicator"
+      ],
+      [
+       "Second",
+       "Component Anvil x5 Gold"
+      ]
+     ]
+    }
+   ]
+  },
+  "Ionic Spark": {
+   "siteName": "Ionic Spark",
+   "url": "https://tftraits.com/traits/ionic-spark/",
+   "description": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "100 health; Letters that restore 2% Health and grant 7% as",
+     "stats": {
+      "Bonus Health": "100",
+      "Letter Attack Speed Gain": "7%",
+      "Letter Frequency": "4",
+      "Letter Heal Percent": "2%",
+      "Performance Number of Rounds": "2",
+      "Personal Gift Ability Power": "25%",
+      "Personal Gift Attack Damage": "25%",
+      "Easter Egg Fan Letter Speed Multiplier": "4",
+      "Fan Groups Visible": "1",
+      "Gold Percent": "10%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "225 health; Personalized gifts that grant 25% ad or 25% ap",
+     "stats": {
+      "Bonus Health": "225",
+      "Letter Attack Speed Gain": "7%",
+      "Letter Frequency": "4",
+      "Letter Heal Percent": "2%",
+      "Performance Number of Rounds": "2",
+      "Personal Gift Ability Power": "25%",
+      "Personal Gift Attack Damage": "25%",
+      "Easter Egg Fan Letter Speed Multiplier": "4",
+      "Fan Groups Visible": "2",
+      "Gold Percent": "10%"
+     }
+    },
+    {
+     "units": 7,
+     "text": "400 health; Every 2 player combats, gain gold and a consumable!",
+     "stats": {
+      "Bonus Health": "400",
+      "Letter Attack Speed Gain": "7%",
+      "Letter Frequency": "4",
+      "Letter Heal Percent": "2%",
+      "Performance Number of Rounds": "2",
+      "Personal Gift Ability Power": "25%",
+      "Personal Gift Attack Damage": "25%",
+      "Easter Egg Fan Letter Speed Multiplier": "4",
+      "Fan Groups Visible": "3",
+      "Gold Percent": "10%"
+     }
+    },
+    {
+     "units": 10,
+     "text": "Fans rush the stage!",
+     "stats": {
+      "Bonus Health": "1200",
+      "Letter Attack Speed Gain": "7%",
+      "Letter Frequency": "4",
+      "Letter Heal Percent": "2%",
+      "Performance Number of Rounds": "2",
+      "Personal Gift Ability Power": "25%",
+      "Personal Gift Attack Damage": "25%",
+      "Easter Egg Fan Letter Speed Multiplier": "4",
+      "Fan Groups Visible": "3",
+      "Gold Percent": "10%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "3 units",
+      "5 units",
+      "7 units",
+      "10 units"
+     ],
+     "rows": [
+      [
+       "Bonus Health",
+       "0",
+       "100",
+       "225",
+       "400",
+       "1200"
+      ],
+      [
+       "Letter Attack Speed Gain",
+       "0%",
+       "7%",
+       "7%",
+       "7%",
+       "7%"
+      ],
+      [
+       "Letter Frequency",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Letter Heal Percent",
+       "2%",
+       "2%",
+       "2%",
+       "2%",
+       "2%"
+      ],
+      [
+       "Performance Number of Rounds",
+       "2",
+       "2",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Personal Gift Ability Power",
+       "25%",
+       "25%",
+       "25%",
+       "25%",
+       "25%"
+      ],
+      [
+       "Personal Gift Attack Damage",
+       "25%",
+       "25%",
+       "25%",
+       "25%",
+       "25%"
+      ]
+     ]
+    },
+    {
+     "title": "Ionic Spark Prismatic Quest",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Req Ionic Spark Fielded",
+       "10"
+      ],
+      [
+       "Req Unique Signatures",
+       "10"
+      ],
+      [
+       "Required Trait Level For Progress",
+       "3"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "3 units",
+      "5 units",
+      "7 units",
+      "10 units"
+     ],
+     "rows": [
+      [
+       "Easter Egg Fan Letter Speed Multiplier",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Fan Groups Visible",
+       "0",
+       "1",
+       "2",
+       "3",
+       "3"
+      ],
+      [
+       "Gold Percent",
+       "0%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Ionic Spark Consumable Stats",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Large Ability Power",
+       "50%"
+      ],
+      [
+       "Large Attack Speed Plus One",
+       "1.5"
+      ],
+      [
+       "Large Crit",
+       "50%"
+      ],
+      [
+       "Large Health Plus One",
+       "1.5"
+      ],
+      [
+       "Small Ability Power",
+       "15%"
+      ],
+      [
+       "Small Attack Damage",
+       "15%"
+      ],
+      [
+       "Small Attack Speed Plus One",
+       "1.12"
+      ],
+      [
+       "Small Crit",
+       "10%"
+      ],
+      [
+       "Small Health Plus One",
+       "1.15"
+      ],
+      [
+       "Sona Attack Damage and Ability Power",
+       "15%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Ionic Spark Prismatic Trait",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Min Angle",
+       "140"
+      ],
+      [
+       "Number of Waves",
+       "3"
+      ],
+      [
+       "Points Per Wave",
+       "21"
+      ],
+      [
+       "Wave Damage",
+       "575"
+      ],
+      [
+       "Wave Interval",
+       "1.5"
+      ]
+     ]
+    }
+   ]
+  },
+  "Jazz": {
+   "siteName": "Jazz",
+   "url": "https://tftraits.com/traits/jazz/",
+   "description": "For each active trait (except uniques), your team gains bonus Health and Damage Amp.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "1% health, 1%",
+     "stats": {
+      "Jazz Damage Amp": "1%",
+      "Jazz Health Percent": "1%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "1.5% health, 1.5%",
+     "stats": {
+      "Jazz Damage Amp": "1.5%",
+      "Jazz Health Percent": "1.5%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "2% health, 1.75%",
+     "stats": {
+      "Jazz Damage Amp": "1.75%",
+      "Jazz Health Percent": "2%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Jazz Damage Amp",
+       "0%",
+       "1%",
+       "1.5%",
+       "1.75%"
+      ],
+      [
+       "Jazz Health Percent",
+       "0%",
+       "1%",
+       "1.5%",
+       "2%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Juggernaut": {
+   "siteName": "Juggernaut",
+   "url": "https://tftraits.com/traits/juggernaut/",
+   "description": "Juggernauts gain Durability, increasing based on their missing Health.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "18% to 25%",
+     "stats": {
+      "Max Frontman Durability": "25%",
+      "Min Frontman Durability": "18%",
+      "Ally Durability": "0",
+      "Bonus Durability From Targetting Units": "5%",
+      "Frontman Durability": "20%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "28% to 35%",
+     "stats": {
+      "Max Frontman Durability": "35%",
+      "Min Frontman Durability": "28%",
+      "Ally Durability": "0",
+      "Bonus Durability From Targetting Units": "5%",
+      "Frontman Durability": "25%"
+     }
+    },
+    {
+     "units": 6,
+     "text": "35% to 48%",
+     "stats": {
+      "Max Frontman Durability": "48%",
+      "Min Frontman Durability": "35%",
+      "Ally Durability": "0",
+      "Bonus Durability From Targetting Units": "5%",
+      "Frontman Durability": "30%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Max Frontman Durability",
+       "0%",
+       "25%",
+       "35%",
+       "48%"
+      ],
+      [
+       "Min Frontman Durability",
+       "0%",
+       "18%",
+       "28%",
+       "35%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Ally Durability",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Bonus Durability From Targetting Units",
+       "0%",
+       "5%",
+       "5%",
+       "5%"
+      ],
+      [
+       "Frontman Durability",
+       "0%",
+       "20%",
+       "25%",
+       "30%"
+      ]
+     ]
+    }
+   ]
+  },
+  "KDA": {
+   "siteName": "K/DA",
+   "url": "https://tftraits.com/traits/kda/",
+   "description": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "POP/STARS: Abilities cost 8% less Mana.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "DRUM GO DUM: 12% health Shield for 8 seconds.",
+     "stats": {}
+    },
+    {
+     "units": 7,
+     "text": "VILLAIN: 45% as that decays over 8 seconds.",
+     "stats": {}
+    },
+    {
+     "units": 10,
+     "text": "I'LL SHOW YOU: Boost all previous effects by 1.25.",
+     "stats": {}
+    },
+    {
+     "units": 13,
+     "text": "WATCH ME: Stun all enemies for 0.8 second.",
+     "stats": {}
+    },
+    {
+     "units": 15,
+     "text": "FIRESTARTER: Enemies take 8% max Health magic damage over 8 seconds.",
+     "stats": {}
+    },
+    {
+     "units": 21,
+     "text": "GIRLS: K/DA members ascend to 4-star.",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Attack Speed Duration",
+       "8"
+      ],
+      [
+       "Damage Over Seconds",
+       "8"
+      ],
+      [
+       "Decaying Attack Speed",
+       "45%"
+      ],
+      [
+       "Mana Reduction",
+       "8%"
+      ],
+      [
+       "Max Health Shield",
+       "12%"
+      ],
+      [
+       "Mid Combat Trigger",
+       "8"
+      ],
+      [
+       "Percent Max Health Damage",
+       "8%"
+      ],
+      [
+       "Previous Trait Boost",
+       "1.25"
+      ],
+      [
+       "Shield Duration",
+       "8"
+      ],
+      [
+       "Stun Duration",
+       "80%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Permanent Attack Damage and Ability Power",
+       "4%"
+      ],
+      [
+       "Prismatic Active",
+       "1"
+      ],
+      [
+       "Trigger On Combat Start",
+       "1"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: K/DA Prismatic Trait",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Prismatic Trait Level",
+       "7"
+      ],
+      [
+       "Star Up Seconds Interval",
+       "2.5"
+      ]
+     ]
+    }
+   ]
+  },
+  "Manager": {
+   "siteName": "Manager",
+   "url": "https://tftraits.com/traits/manager/",
+   "description": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "6% ad ap",
+     "stats": {
+      "Attack Damage and Ability Power": "6%",
+      "Gold": "0",
+      "Interval": "5",
+      "Mana": "0",
+      "Health Percent": "15%",
+      "Hex Stat Multiplier": "1",
+      "Number of Hexes": "1"
+     }
+    },
+    {
+     "units": 3,
+     "text": "AND 8 Mana",
+     "stats": {
+      "Attack Damage and Ability Power": "6%",
+      "Gold": "0",
+      "Interval": "5",
+      "Mana": "8",
+      "Health Percent": "20%",
+      "Hex Stat Multiplier": "1",
+      "Number of Hexes": "1"
+     }
+    },
+    {
+     "units": 4,
+     "text": "AND they drop 1 Gold!",
+     "stats": {
+      "Attack Damage and Ability Power": "6%",
+      "Gold": "1",
+      "Interval": "5",
+      "Mana": "8",
+      "Health Percent": "25%",
+      "Hex Stat Multiplier": "1",
+      "Number of Hexes": "1"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Attack Damage and Ability Power",
+       "0%",
+       "6%",
+       "6%",
+       "6%"
+      ],
+      [
+       "Gold",
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "Interval",
+       "5",
+       "5",
+       "5",
+       "5"
+      ],
+      [
+       "Mana",
+       "0",
+       "0",
+       "8",
+       "8"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Health Percent",
+       "0%",
+       "15%",
+       "20%",
+       "25%"
+      ],
+      [
+       "Hex Stat Multiplier",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Number of Hexes",
+       "0",
+       "1",
+       "1",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  "Mariachi": {
+   "siteName": "Mariachi",
+   "url": "https://tftraits.com/traits/mariachi/",
+   "description": "When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life. Whenever she drops below 50% Health, she leaps away and transforms back to Human form.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Melodic Heart": {
+   "siteName": "Melodic Heart",
+   "url": "https://tftraits.com/traits/melodic-heart/",
+   "description": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "One Monster Band": {
+   "siteName": "One Monster Band",
+   "url": "https://tftraits.com/traits/one-monster-band/",
+   "description": "Baron Nashor takes up 2 team slots and is unstoppable. After the first time Baron Nashor casts, he envelops the board in song, stealing 5% Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Pentakill": {
+   "siteName": "Pentakill",
+   "url": "https://tftraits.com/traits/pentakill/",
+   "description": "Pentakill members gain Attack Damage and Ability Power. The first few enemies to drop below 10% Health are executed and summon an allied ghoul in their place.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "15% ad ap, 2 enemies",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "35% ad ap, 3 enemies",
+     "stats": {}
+    },
+    {
+     "units": 7,
+     "text": "40% ad ap, 4 enemies. The first enemy to die summons the Iron Maiden instead.",
+     "stats": {}
+    },
+    {
+     "units": 7,
+     "text": "40% ad ap. MOSH PIT!!!!!!!",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 0",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "Tier 4",
+      "Tier 5",
+      "Tier 6",
+      "Tier 7"
+     ],
+     "rows": [
+      [
+       "Attack Damage and Ability Power",
+       "0%",
+       "15%",
+       "35%",
+       "40%",
+       "40%",
+       "40%",
+       "40%",
+       "40%"
+      ],
+      [
+       "Execute Threshold",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ],
+      [
+       "Number of Ghouls",
+       "0",
+       "2",
+       "3",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4"
+      ]
+     ]
+    },
+    {
+     "title": "Iron Maiden by stage",
+     "note": "",
+     "columns": [
+      "",
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4",
+      "Stage 5",
+      "Stage 6",
+      "Stage 7"
+     ],
+     "rows": [
+      [
+       "Ascension Attack Speed",
+       "1.3",
+       "1.3",
+       "1.3",
+       "1.3",
+       "1.3",
+       "1.3",
+       "1.3"
+      ],
+      [
+       "Auto Attack Damage",
+       "140",
+       "140",
+       "140",
+       "140",
+       "140",
+       "140",
+       "140"
+      ],
+      [
+       "Health",
+       "1000",
+       "1200",
+       "1300",
+       "1750",
+       "2500",
+       "3000",
+       "3000"
+      ]
+     ]
+    },
+    {
+     "title": "Ghoul by stage",
+     "note": "",
+     "columns": [
+      "",
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4",
+      "Stage 5",
+      "Stage 6",
+      "Stage 7"
+     ],
+     "rows": [
+      [
+       "Auto Attack Damage",
+       "25",
+       "37.5",
+       "56.25",
+       "85",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Health",
+       "300",
+       "300",
+       "400",
+       "500",
+       "650",
+       "800",
+       "800"
+      ],
+      [
+       "Rapidly Decaying Attack Speed Amount",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "Rapidly Decaying Attack Speed Duration",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4",
+       "4"
+      ]
+     ]
+    },
+    {
+     "title": "Pentakill Prismatic Quest",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Carry Kills Req",
+       "55"
+      ],
+      [
+       "Double Kill Req",
+       "2"
+      ],
+      [
+       "Kill Req",
+       "1"
+      ],
+      [
+       "Level Req",
+       "10"
+      ],
+      [
+       "Lightbringer Selection Window",
+       "50%"
+      ],
+      [
+       "Lightbringer Takedown Window",
+       "80%"
+      ],
+      [
+       "Pentakill Req",
+       "5"
+      ],
+      [
+       "Quadra Kill Req",
+       "4"
+      ],
+      [
+       "Required Trait Level For Progress",
+       "3"
+      ],
+      [
+       "Triple Kill Req",
+       "3"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 0",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "Tier 4",
+      "Tier 5",
+      "Tier 6",
+      "Tier 7"
+     ],
+     "rows": [
+      [
+       "Prismatic Max Health Damage Per Second",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ],
+      [
+       "Prismatic Max Health Heal Per Second",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Prodigy": {
+   "siteName": "Prodigy",
+   "url": "https://tftraits.com/traits/prodigy/",
+   "description": "Your team gains 1 Mana Regen. Prodigies gain more.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "2",
+     "stats": {
+      "Ally Bonus Mana Regen": "1",
+      "Percent Damage Ally Heal": "0%",
+      "Prodigy Bonus Mana Regen": "2"
+     }
+    },
+    {
+     "units": 3,
+     "text": "3",
+     "stats": {
+      "Ally Bonus Mana Regen": "1",
+      "Percent Damage Ally Heal": "0%",
+      "Prodigy Bonus Mana Regen": "3"
+     }
+    },
+    {
+     "units": 4,
+     "text": "5",
+     "stats": {
+      "Ally Bonus Mana Regen": "1",
+      "Percent Damage Ally Heal": "0%",
+      "Prodigy Bonus Mana Regen": "5"
+     }
+    },
+    {
+     "units": 5,
+     "text": "6; The lowest Health ally heals for 10% of damage dealt by Prodigies' abilties.",
+     "stats": {
+      "Ally Bonus Mana Regen": "1",
+      "Percent Damage Ally Heal": "10%",
+      "Prodigy Bonus Mana Regen": "6"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Ally Bonus Mana Regen",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Percent Damage Ally Heal",
+       "0%",
+       "0%",
+       "0%",
+       "10%"
+      ],
+      [
+       "Prodigy Bonus Mana Regen",
+       "2",
+       "3",
+       "5",
+       "6"
+      ]
+     ]
+    }
+   ]
+  },
+  "Producer": {
+   "siteName": "Producer",
+   "url": "https://tftraits.com/traits/producer/",
+   "description": "When Sona is fielded, choose a band to feature, gaining their trait. Sona converts all bonus Attack Damage and Attack Speed into Ability Power.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "R&B": {
+   "siteName": "R&B",
+   "url": "https://tftraits.com/traits/r-and-b/",
+   "description": "",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "Your team takes 6% less damage from Abilities.",
+     "stats": {
+      "Ability Damage Blocked": "6%",
+      "Damage Redirection": "70%",
+      "Mel Gunblade": "25%",
+      "Level": "1"
+     }
+    },
+    {
+     "units": 2,
+     "text": "Your strongest Mel and Rell are soul-linked. 70% of damage Mel takes is redirected to Rell. Rell heals for 25% of damage dealt by Mel.",
+     "stats": {
+      "Ability Damage Blocked": "6%",
+      "Damage Redirection": "70%",
+      "Mel Gunblade": "25%",
+      "Level": "2"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "1 units",
+      "2 units"
+     ],
+     "rows": [
+      [
+       "Ability Damage Blocked",
+       "6%",
+       "6%"
+      ],
+      [
+       "Damage Redirection",
+       "70%",
+       "70%"
+      ],
+      [
+       "Mel Gunblade",
+       "25%",
+       "25%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "1 units",
+      "2 units"
+     ],
+     "rows": [
+      [
+       "Level",
+       "1",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  "Record Mogul": {
+   "siteName": "Record Mogul",
+   "url": "https://tftraits.com/traits/record-mogul/",
+   "description": "Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health. The Record Contract is returned when the Recording Artist is sold or benched.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Renegade": {
+   "siteName": "Renegade",
+   "url": "https://tftraits.com/traits/renegade/",
+   "description": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "15% crit, 12%",
+     "stats": {
+      "Crit Chance": "15%",
+      "Crit Damage": "12%",
+      "Durability": "0%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "20% crit, 16%",
+     "stats": {
+      "Crit Chance": "20%",
+      "Crit Damage": "16%",
+      "Durability": "0%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "25% crit, 20%",
+     "stats": {
+      "Crit Chance": "25%",
+      "Crit Damage": "20%",
+      "Durability": "0%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "35% crit, 22% Additionally, Renegades gain 10% Durability.",
+     "stats": {
+      "Crit Chance": "35%",
+      "Crit Damage": "22%",
+      "Durability": "10%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Crit Chance",
+       "15%",
+       "20%",
+       "25%",
+       "35%"
+      ],
+      [
+       "Crit Damage",
+       "12%",
+       "16%",
+       "20%",
+       "22%"
+      ],
+      [
+       "Durability",
+       "0%",
+       "0%",
+       "0%",
+       "10%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Renegade High Rolling Stage Value",
+     "note": "",
+     "columns": [
+      "",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "rows": [
+      [
+       "Stage2",
+       "80%",
+       "20%",
+       "0%",
+       "0%",
+       "0%",
+       "0%"
+      ],
+      [
+       "Stage3",
+       "30%",
+       "60%",
+       "5%",
+       "5%",
+       "0%",
+       "0%"
+      ],
+      [
+       "Stage4",
+       "30%",
+       "48%",
+       "15%",
+       "5%",
+       "2%",
+       "0%"
+      ],
+      [
+       "Stage5",
+       "20%",
+       "45%",
+       "25%",
+       "8%",
+       "2%",
+       "0%"
+      ],
+      [
+       "Stage6",
+       "20%",
+       "45%",
+       "25%",
+       "8%",
+       "2%",
+       "0%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Rock": {
+   "siteName": "Rock",
+   "url": "https://tftraits.com/traits/rock/",
+   "description": "The Infernal Idol grows stronger based on the star level of your Rock champions.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "Summon the Infernal Idol.",
+     "stats": {
+      "Damage Repeat Duration": "3",
+      "Damage Repeat Number of Targets": "2",
+      "Damage Repeat Percent": "18%",
+      "Heal Percent": "10%",
+      "Attack Damage Per Tier": "40",
+      "Heal": "0",
+      "Health Per Trait Total Starlevel": "35%",
+      "Laser Damage Reduction Per Enemy Hit": "40%",
+      "Passive Ability Power Heal": "30",
+      "Passive Attack Damage Damage": "50",
+      "Spawn Invulnerable Time": "1",
+      "Spell Damage": "0"
+     }
+    },
+    {
+     "units": 4,
+     "text": "He heals for 10% of damage dealt by Rock champions.",
+     "stats": {
+      "Damage Repeat Duration": "3",
+      "Damage Repeat Number of Targets": "2",
+      "Damage Repeat Percent": "18%",
+      "Heal Percent": "10%",
+      "Attack Damage Per Tier": "60",
+      "Heal": "0",
+      "Health Per Trait Total Starlevel": "35%",
+      "Laser Damage Reduction Per Enemy Hit": "40%",
+      "Passive Ability Power Heal": "50",
+      "Passive Attack Damage Damage": "75",
+      "Spawn Invulnerable Time": "1",
+      "Spell Damage": "0"
+     }
+    },
+    {
+     "units": 5,
+     "text": "On cast, he fires a massive blast through the most enemies!",
+     "stats": {
+      "Damage Repeat Duration": "3",
+      "Damage Repeat Number of Targets": "2",
+      "Damage Repeat Percent": "18%",
+      "Heal Percent": "10%",
+      "Attack Damage Per Tier": "110",
+      "Heal": "200",
+      "Health Per Trait Total Starlevel": "35%",
+      "Laser Damage Reduction Per Enemy Hit": "40%",
+      "Passive Ability Power Heal": "85",
+      "Passive Attack Damage Damage": "115",
+      "Spawn Invulnerable Time": "1",
+      "Spell Damage": "450"
+     }
+    },
+    {
+     "units": 7,
+     "text": "Every 3 seconds he lives, 2 bolts blast nearby enemies, repeating 18% of damage dealt by Rock champions as magic damage.",
+     "stats": {
+      "Damage Repeat Duration": "3",
+      "Damage Repeat Number of Targets": "2",
+      "Damage Repeat Percent": "18%",
+      "Heal Percent": "10%",
+      "Attack Damage Per Tier": "175",
+      "Heal": "275",
+      "Health Per Trait Total Starlevel": "35%",
+      "Laser Damage Reduction Per Enemy Hit": "40%",
+      "Passive Ability Power Heal": "120",
+      "Passive Attack Damage Damage": "175",
+      "Spawn Invulnerable Time": "1",
+      "Spell Damage": "650"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "3 units",
+      "4 units",
+      "5 units",
+      "7 units"
+     ],
+     "rows": [
+      [
+       "Damage Repeat Duration",
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "Damage Repeat Number of Targets",
+       "2",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Damage Repeat Percent",
+       "18%",
+       "18%",
+       "18%",
+       "18%"
+      ],
+      [
+       "Heal Percent",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ]
+     ]
+    },
+    {
+     "title": "Infernal Idol health by stage",
+     "note": "",
+     "columns": [
+      "",
+      "Stage 1",
+      "Stage 3",
+      "Stage 4",
+      "Stage 5",
+      "Stage 6"
+     ],
+     "rows": [
+      [
+       "3 Rock",
+       "75%",
+       "135%",
+       "240%",
+       "305%",
+       "375%"
+      ],
+      [
+       "4 Rock",
+       "1",
+       "1.45",
+       "2.6",
+       "3.85",
+       "5.25"
+      ],
+      [
+       "5 Rock",
+       "0.8",
+       "1.7",
+       "3.3",
+       "5",
+       "6.5"
+      ],
+      [
+       "7 Rock",
+       "1.2",
+       "3.25",
+       "4.75",
+       "7.5",
+       "8.5"
+      ]
+     ]
+    },
+    {
+     "title": "Infernal Idol",
+     "note": "",
+     "columns": [
+      "",
+      "3 units",
+      "4 units",
+      "5 units",
+      "7 units"
+     ],
+     "rows": [
+      [
+       "Attack Damage Per Tier",
+       "40",
+       "60",
+       "110",
+       "175"
+      ],
+      [
+       "Heal",
+       "0",
+       "0",
+       "200",
+       "275"
+      ],
+      [
+       "Health Per Trait Total Starlevel",
+       "35%",
+       "35%",
+       "35%",
+       "35%"
+      ],
+      [
+       "Laser Damage Reduction Per Enemy Hit",
+       "40%",
+       "40%",
+       "40%",
+       "40%"
+      ],
+      [
+       "Passive Ability Power Heal",
+       "30",
+       "50",
+       "85",
+       "120"
+      ],
+      [
+       "Passive Attack Damage Damage",
+       "50",
+       "75",
+       "115",
+       "175"
+      ],
+      [
+       "Spawn Invulnerable Time",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Spell Damage",
+       "0",
+       "0",
+       "450",
+       "650"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: Rock Idol Scaling",
+     "note": "",
+     "columns": [
+      "",
+      "0",
+      "100"
+     ],
+     "rows": [
+      [
+       "Ability Power",
+       "0",
+       "10"
+      ],
+      [
+       "Attack Damage",
+       "0",
+       "10"
+      ],
+      [
+       "h EALTH",
+       "0",
+       "35"
+      ]
+     ]
+    }
+   ]
+  },
+  "Slayer": {
+   "siteName": "Slayer",
+   "url": "https://tftraits.com/traits/slayer/",
+   "description": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "20% as, 8% omnivamp",
+     "stats": {
+      "Attack Speed": "20%",
+      "Increase Max Based On Missing Health": "1",
+      "Omnivamp": "8%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "35% as, 10% omnivamp",
+     "stats": {
+      "Attack Speed": "35%",
+      "Increase Max Based On Missing Health": "1",
+      "Omnivamp": "10%"
+     }
+    },
+    {
+     "units": 6,
+     "text": "55% as, 12% omnivamp",
+     "stats": {
+      "Attack Speed": "55%",
+      "Increase Max Based On Missing Health": "1",
+      "Omnivamp": "12%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "2 units",
+      "4 units",
+      "6 units"
+     ],
+     "rows": [
+      [
+       "Attack Speed",
+       "20%",
+       "35%",
+       "55%"
+      ],
+      [
+       "Increase Max Based On Missing Health",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "Omnivamp",
+       "8%",
+       "10%",
+       "12%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Swiftstriker": {
+   "siteName": "Swiftstriker",
+   "url": "https://tftraits.com/traits/swiftstriker/",
+   "description": "Your team gains 10% Attack Speed. Swiftstrikers gain more every 2 seconds, up to 5 times.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "5% as per stack",
+     "stats": {
+      "Period": "2",
+      "Stacks": "5",
+      "Swiftie Attack Speed": "5%",
+      "Team Attack Speed": "10%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "8% as per stack",
+     "stats": {
+      "Period": "2",
+      "Stacks": "5",
+      "Swiftie Attack Speed": "8%",
+      "Team Attack Speed": "10%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "15% as per stack",
+     "stats": {
+      "Period": "2",
+      "Stacks": "5",
+      "Swiftie Attack Speed": "15%",
+      "Team Attack Speed": "10%"
+     }
+    },
+    {
+     "units": 5,
+     "text": "22% as per stack",
+     "stats": {
+      "Period": "2",
+      "Stacks": "5",
+      "Swiftie Attack Speed": "22%",
+      "Team Attack Speed": "10%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units",
+      "5 units"
+     ],
+     "rows": [
+      [
+       "Period",
+       "0",
+       "2",
+       "2",
+       "2",
+       "2"
+      ],
+      [
+       "Stacks",
+       "0",
+       "5",
+       "5",
+       "5",
+       "5"
+      ],
+      [
+       "Swiftie Attack Speed",
+       "0%",
+       "5%",
+       "8%",
+       "15%",
+       "22%"
+      ],
+      [
+       "Team Attack Speed",
+       "0%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ]
+     ]
+    }
+   ]
+  },
+  "Synthwave": {
+   "siteName": "Synthwave",
+   "url": "https://tftraits.com/traits/synthwave/",
+   "description": "At 35% Health, gain Shield for 4 seconds equal to 40% of Healing and Shielding received this combat.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Tango": {
+   "siteName": "Tango",
+   "url": "https://tftraits.com/traits/tango/",
+   "description": "Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  },
+  "Trickshot": {
+   "siteName": "Trickshot",
+   "url": "https://tftraits.com/traits/trickshot/",
+   "description": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage.",
+   "tiers": [
+    {
+     "units": 2,
+     "text": "1 richochet; 22% of previous damage",
+     "stats": {
+      "Number of Richochets": "1",
+      "Richochet Damage": "22%"
+     }
+    },
+    {
+     "units": 3,
+     "text": "1 richochet; 30% of previous damage",
+     "stats": {
+      "Number of Richochets": "1",
+      "Richochet Damage": "30%"
+     }
+    },
+    {
+     "units": 4,
+     "text": "2 richochets; 30% of previous damage",
+     "stats": {
+      "Number of Richochets": "2",
+      "Richochet Damage": "30%"
+     }
+    }
+   ],
+   "tables": [
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Inactive",
+      "2 units",
+      "3 units",
+      "4 units"
+     ],
+     "rows": [
+      [
+       "Number of Richochets",
+       "0",
+       "1",
+       "1",
+       "2"
+      ],
+      [
+       "Richochet Damage",
+       "0%",
+       "22%",
+       "30%",
+       "30%"
+      ]
+     ]
+    }
+   ]
+  },
+  "True Damage": {
+   "siteName": "True Damage",
+   "url": "https://tftraits.com/traits/true-damage/",
+   "description": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing. Every 4 rounds, choose to convert Bling into rewards or Keep Rising.",
+   "tiers": [
+    {
+     "units": 3,
+     "text": "A-Side: Win True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "67% true damage. 10 Bling on kill + 30 if you win combat.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "67% true damage. 10 Bling on kill + 30 if you win combat. Prismatic: KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling.",
+     "stats": {}
+    },
+    {
+     "units": 3,
+     "text": "B-Side: Lose After losing, gain 20 Bling + 4 per consecutive loss on the B-Side. If you win, lose 20% of your Bling.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "Each round after combat, heal 2 player Health and gain 2 XP.",
+     "stats": {}
+    },
+    {
+     "units": 5,
+     "text": "Each round after combat, heal 2 player Health and gain 2 XP. Prismatic: GIANTS blasts from the record player! True Damage members deal 99% bonus true damage and drop gold on kill.",
+     "stats": {}
+    }
+   ],
+   "tables": [
+    {
+     "title": "True Damage cashouts",
+     "note": "Every 4 rounds you can convert your Bling: you gain one of the bundles of the highest row your Bling has reached.",
+     "columns": [
+      "Bling",
+      "Rewards"
+     ],
+     "rows": [
+      [
+       "0 Bling",
+       "50% Item Remover 50% Reforger"
+      ],
+      [
+       "30 Bling",
+       "33.3% x2 Gold 33.3% random 2-cost champion 33.3% Qiyana"
+      ],
+      [
+       "60 Bling",
+       "33.3% random 2-cost champion random 3-cost champion 33.3% x5 Gold 33.3% Lesser Champion Duplicator"
+      ],
+      [
+       "100 Bling",
+       "25% random component 25% x9 Gold 25% x3 random 3-cost champion 25% x3 Gold x2 random 3-cost True Damage champion"
+      ],
+      [
+       "150 Bling",
+       "25% x6 Gold x2 random 3-cost champion 25% x5 Gold Lesser Champion Duplicator 25% random component x4 Gold 25% Qiyana Ekko random component"
+      ],
+      [
+       "225 Bling",
+       "25% x2 Gold random emblem item 25% random component random 4-cost champion x4 Gold 25% x2 random component 25% random component x12 Gold"
+      ],
+      [
+       "300 Bling",
+       "25% x2 random component x10 Gold 25% x2 random 4-cost champion x7 Gold random component 25% random craftable item x10 Gold Reforger 25% True Damage Emblem x2 Gold random component"
+      ],
+      [
+       "400 Bling",
+       "20% x4 random component x8 Gold 20% x2 random 4-cost champion Lucky item chest random craftable item 20% Spatula Frying Pan x15 Gold 20% True Damage Emblem x2 random component x2 random 5-cost champion 20% Artifact Anvil random craftable item x4 Gold"
+      ],
+      [
+       "500 Bling",
+       "25% x55 Gold Radiant lucky item chest 25% Tactician's Crown x10 Gold Radiant lucky item chest 25% x2 random 5-cost champion Radiant lucky item chest random radiant item Reforger 25% x2 Completed Item Anvil x8 Gold Radiant lucky item chest"
+      ],
+      [
+       "600 Bling",
+       "25% Tactician's Crown x25 Gold Lucky item chest Radiant lucky item chest Item Remover 25% x3 random 5-cost champion x10 Gold Radiant lucky item chest x3 random craftable item Item Remover 25% ? Hand Of Justice Radiant Sterak's Gage x20 Gold ★★ Yasuo ★★ Yone Quicksilver x2 Item Remover 25% x30 Gold x2 Completed Item Anvil ★★ True Damage Akali Radiant Infinity Edge Item Remover"
+      ],
+      [
+       "800 Bling",
+       "33.3% ★★ Nunu & Willump Mittens Talisman of Ascension x2 Tactician's Crown x2 Radiant lucky item chest x50 Gold 33.3% x5 random radiant item Golden Item Remover x5 Item Remover x30 Gold x3 random 5-cost champion 33.3% ★★ Vi Radiant Infinity Edge Radiant Hand of Justice Radiant Edge of Night ★★ True Damage Akali x45 Gold Tactician's Crown"
+      ],
+      [
+       "1000 Bling",
+       "50% x100 Gold x8 Champion Duplicator x3 random radiant item random tactician's item 50% ★★★ K/DA Akali ★★★ True Damage Akali ★★★ Aphelios ★★★ Dr. Mundo ★★★ Gwen ★★★ Janna ★★★ Miss Fortune ★★★ Mordekaiser ★★★ Nidalee ★★★ Nunu & Willump ★★★ Pyke ★★★ Rell ★★★ Taliyah ★★★ Teemo ★★★ Twisted Fate ★★★ Vi ★★★ Vladimir ★★★ Zeri ★★★ Lee Sin random tactician's item Radiant Blue Buff"
+      ]
+     ]
+    },
+    {
+     "title": "True Damage extras",
+     "note": "",
+     "columns": [
+      "Name",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Keep earning Bling!",
+       "Keep on Rising"
+      ]
+     ]
+    },
+    {
+     "title": "Numbers in the trait text",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3"
+     ],
+     "rows": [
+      [
+       "Rounds Between Cashouts",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Side A Bling Gain On Loss",
+       "20",
+       "20",
+       "20"
+      ],
+      [
+       "Side A Bling Percent Loss On Win",
+       "20%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Side A Heal Each Round",
+       "0",
+       "2",
+       "2"
+      ],
+      [
+       "Side A Rep Gain On Loss",
+       "4",
+       "4",
+       "4"
+      ],
+      [
+       "Side A XP Gain Each Round",
+       "0",
+       "2",
+       "2"
+      ],
+      [
+       "Side B Bling Gain On Kill",
+       "2",
+       "4",
+       "10"
+      ],
+      [
+       "Side B Bling Gain On Win",
+       "15",
+       "20",
+       "30"
+      ],
+      [
+       "Side B Bonus TD Percent",
+       "18%",
+       "30%",
+       "67%"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values",
+     "note": "",
+     "columns": [
+      "",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3"
+     ],
+     "rows": [
+      [
+       "Side B Execute Threshold",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Side B Omnivamp",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    {
+     "title": "Raw game values: True Damage Prismatic Trait",
+     "note": "",
+     "columns": [
+      "",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Base Giant Size",
+       "1.3"
+      ],
+      [
+       "Big Giant Size Multiplier",
+       "180%"
+      ],
+      [
+       "Giant Bonus Health",
+       "2000"
+      ],
+      [
+       "Giant Max Health Heal",
+       "10%"
+      ],
+      [
+       "Gold Per Kill",
+       "3"
+      ],
+      [
+       "Seconds Between Pulse Anim",
+       "1.935"
+      ],
+      [
+       "Stomp True Damage",
+       "400"
+      ]
+     ]
+    }
+   ]
+  },
+  "Windblessed": {
+   "siteName": "Windblessed",
+   "url": "https://tftraits.com/traits/windblessed/",
+   "description": "Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds.",
+   "tiers": [
+    {
+     "units": 1,
+     "text": "",
+     "stats": {}
+    }
+   ],
+   "tables": []
+  }
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "source": "https://tftraits.com/roles/",
+ "fetched": "2026-12-13",
+ "note": "line: front = Tank, Fighter or Reaper; back = Carry or Caster; Specialists by range (2 or less = front). Edit line by hand if you disagree; a refetch overwrites it.",
+ "champions": {
+  "Elise": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Gnar": {
+   "role": "Hyb Specialist",
+   "range": 4,
+   "line": "back"
+  },
+  "Katarina": {
+   "role": "AP Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Kayn": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Kennen": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Kobuko": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Lillia": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Neeko": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Olaf": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Sett": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Taric": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Varus": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Yunara": {
+   "role": "AD Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Ziggs": {
+   "role": "AP Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Zoe": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Annie": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Ashe": {
+   "role": "AD Carry",
+   "range": 5,
+   "line": "back"
+  },
+  "Camille": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Ezreal": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Gragas": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Illaoi": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Jax": {
+   "role": "AP Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Karthus": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Lucian": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Lulu": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Lux": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Nasus": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Qiyana": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Renata Glasc": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Renekton": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Samira": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Seraphine": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Tristana": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Amumu": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Bard": {
+   "role": "AP Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Braum": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Briar": {
+   "role": "AD Reaper",
+   "range": 1,
+   "line": "front"
+  },
+  "Draven": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Ekko": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Evelynn": {
+   "role": "AP Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Galio": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "KSante": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Kaisa": {
+   "role": "AD Carry",
+   "range": 5,
+   "line": "back"
+  },
+  "Malzahar": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Senna": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Swain": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Syndra": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Tibbers": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Viego": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Ahri": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Alistar": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Alune": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Aurora": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Garen": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Graves": {
+   "role": "AD Fighter",
+   "range": 2,
+   "line": "front"
+  },
+  "Jhin": {
+   "role": "AD Specialist",
+   "range": 5,
+   "line": "back"
+  },
+  "Jinx": {
+   "role": "AD Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Kayle": {
+   "role": "AP Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Leona": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Locke": {
+   "role": "AP Reaper",
+   "range": 1,
+   "line": "front"
+  },
+  "Mel": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Shyvana": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Thresh": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Vayne": {
+   "role": "AD Carry",
+   "range": 5,
+   "line": "back"
+  },
+  "Wukong": {
+   "role": "AD Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Xayah": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Yasuo": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Yone": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Yorick": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Yuumi": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Zac": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Akali True Damage": {
+   "role": "AP Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Akali KDA": {
+   "role": "AD Reaper",
+   "range": 1,
+   "line": "front"
+  },
+  "Aphelios": {
+   "role": "AD Carry",
+   "range": 5,
+   "line": "back"
+  },
+  "Dr Mundo": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Gwen": {
+   "role": "AP Fighter",
+   "range": 2,
+   "line": "front"
+  },
+  "Janna": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Lee Sin": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Miss Fortune": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Mordekaiser": {
+   "role": "AP Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Nidalee": {
+   "role": "AP Fighter",
+   "range": 6,
+   "line": "front"
+  },
+  "Nunu": {
+   "role": "AP Specialist",
+   "range": 1,
+   "line": "front"
+  },
+  "Pyke": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Rell": {
+   "role": "AP Tank",
+   "range": 1,
+   "line": "front"
+  },
+  "Taliyah": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Teemo": {
+   "role": "AP Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Twisted Fate": {
+   "role": "AP Carry",
+   "range": 4,
+   "line": "back"
+  },
+  "Vi": {
+   "role": "AD Fighter",
+   "range": 1,
+   "line": "front"
+  },
+  "Vladimir": {
+   "role": "AP Fighter",
+   "range": 2,
+   "line": "front"
+  },
+  "Zeri": {
+   "role": "AD Caster",
+   "range": 4,
+   "line": "back"
+  },
+  "Baron Nashor": {
+   "role": "AD Fighter",
+   "range": 2,
+   "line": "front"
+  },
+  "Rakan": {
+   "role": "AP Reaper",
+   "range": 2,
+   "line": "front"
+  },
+  "Smeech": {
+   "role": "AD Specialist",
+   "range": 1,
+   "line": "front"
+  },
+  "Sona": {
+   "role": "AP Specialist",
+   "range": 10,
+   "line": "back"
+  }
+ }
+}

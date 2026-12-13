@@ -1,0 +1,165 @@
+{
+ "source": "https://tftraits.com/items/",
+ "fetched": "2026-12-12",
+ "note": "base: what the emblem is made from (Spatula or Frying Pan) plus component; base null = can't be crafted.",
+ "emblems": {
+  "Arcanist": {
+   "item": "Arcanist Emblem",
+   "base": "Frying Pan",
+   "component": "Needlessly Large Rod",
+   "url": "https://tftraits.com/items/arcanist-emblem/"
+  },
+  "Beach Pop": {
+   "item": "Beach Pop Emblem",
+   "base": "Spatula",
+   "component": "Tear of the Goddess",
+   "url": "https://tftraits.com/items/beach-pop-emblem/"
+  },
+  "Bodyguard": {
+   "item": "Bodyguard Emblem",
+   "base": "Frying Pan",
+   "component": "Chain Vest",
+   "url": "https://tftraits.com/items/bodyguard-emblem/"
+  },
+  "Choreographer": {
+   "item": "Choreographer Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/choreographer-emblem/"
+  },
+  "Classical": {
+   "item": "Classical Emblem",
+   "base": "Spatula",
+   "component": "Recurve Bow",
+   "url": "https://tftraits.com/items/classical-emblem/"
+  },
+  "Frontman": {
+   "item": "Frontman Emblem",
+   "base": "Frying Pan",
+   "component": "Giant's Belt",
+   "url": "https://tftraits.com/items/frontman-emblem/"
+  },
+  "Heartsteel": {
+   "item": "Heartsteel Emblem",
+   "base": "Spatula",
+   "component": "Chain Vest",
+   "url": "https://tftraits.com/items/heartsteel-emblem/"
+  },
+  "Hitmaker": {
+   "item": "Hitmaker Emblem",
+   "base": "Frying Pan",
+   "component": "B.F. Sword",
+   "url": "https://tftraits.com/items/hitmaker-emblem/"
+  },
+  "Hyperpop": {
+   "item": "Hyperpop Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/hyperpop-emblem/"
+  },
+  "Illbeats": {
+   "item": "IllBeats Emblem",
+   "base": "Spatula",
+   "component": "Giant's Belt",
+   "url": "https://tftraits.com/items/illbeats-emblem/"
+  },
+  "Ionic Spark": {
+   "item": "Ionic Spark Emblem",
+   "base": "Spatula",
+   "component": "Negatron Cloak",
+   "url": "https://tftraits.com/items/ionic-spark-emblem/"
+  },
+  "Jazz": {
+   "item": "Jazz Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/jazz-emblem/"
+  },
+  "Juggernaut": {
+   "item": "Juggernaut Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/juggernaut-emblem/"
+  },
+  "KDA": {
+   "item": "K/DA Emblem",
+   "base": "Spatula",
+   "component": "Needlessly Large Rod",
+   "url": "https://tftraits.com/items/kda-emblem/"
+  },
+  "Manager": {
+   "item": "Manager Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/manager-emblem/"
+  },
+  "Pentakill": {
+   "item": "Pentakill Emblem",
+   "base": "Spatula",
+   "component": "B.F. Sword",
+   "url": "https://tftraits.com/items/pentakill-emblem/"
+  },
+  "Prodigy": {
+   "item": "Prodigy Emblem",
+   "base": "Frying Pan",
+   "component": "Tear of the Goddess",
+   "url": "https://tftraits.com/items/prodigy-emblem/"
+  },
+  "Renegade": {
+   "item": "Renegade Emblem",
+   "base": "Frying Pan",
+   "component": "Sparring Gloves",
+   "url": "https://tftraits.com/items/renegade-emblem/"
+  },
+  "Rock": {
+   "item": "Rock Emblem",
+   "base": "Spatula",
+   "component": "Sparring Gloves",
+   "url": "https://tftraits.com/items/rock-emblem/"
+  },
+  "Slayer": {
+   "item": "Slayer Emblem",
+   "base": "Frying Pan",
+   "component": "Negatron Cloak",
+   "url": "https://tftraits.com/items/slayer-emblem/"
+  },
+  "Swiftstriker": {
+   "item": "Swiftstriker Emblem",
+   "base": "Frying Pan",
+   "component": "Recurve Bow",
+   "url": "https://tftraits.com/items/swiftstriker-emblem/"
+  },
+  "True Damage": {
+   "item": "True Damage Emblem",
+   "base": null,
+   "component": null,
+   "url": "https://tftraits.com/items/true-damage-emblem/"
+  }
+ },
+ "tactician": {
+  "Tactician's Crown": {
+   "recipe": [
+    "Spatula",
+    "Spatula"
+   ],
+   "effect": "Your team gains +1 maximum team size. 10% chance to drop 1 gold when you win combat....the Heart of a hero...",
+   "url": "https://tftraits.com/items/tacticians-crown/"
+  },
+  "Tactician's Cape": {
+   "recipe": [
+    "Frying Pan",
+    "Spatula"
+   ],
+   "effect": "Your team gains +1 maximum team size. 10% chance to drop 1 gold after 10 seconds of combat....and a bit of Luck.",
+   "url": "https://tftraits.com/items/tacticians-cape/"
+  },
+  "Tactician's Shield": {
+   "recipe": [
+    "Frying Pan",
+    "Frying Pan"
+   ],
+   "effect": "Your team gains +1 maximum team size. 10% chance to drop 1 gold when the holder dies. Imbued with a Philosopher's wisdom...",
+   "url": "https://tftraits.com/items/tacticians-shield/"
+  }
+ }
+}

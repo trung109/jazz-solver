@@ -1,0 +1,275 @@
+{
+ "source": "https://tftraits.com/champions/",
+ "fetched": "2026-12-12",
+ "champions": {
+  "Kobuko": {
+   "cost": 1,
+   "steps": [
+    "2-star Ziggs with 1 item"
+   ],
+   "condition": "2-star Ziggs with 1 item",
+   "url": "https://tftraits.com/champions/kobuko/"
+  },
+  "Ashe": {
+   "cost": 2,
+   "steps": [
+    "A Beach Pop champion with 2 items."
+   ],
+   "condition": "A Beach Pop champion with 2 items.",
+   "url": "https://tftraits.com/champions/ashe/"
+  },
+  "Lulu": {
+   "cost": 2,
+   "steps": [
+    "Have your Hyperpop champions cast 10 times with the trait active."
+   ],
+   "condition": "Have your Hyperpop champions cast 10 times with the trait active.",
+   "url": "https://tftraits.com/champions/lulu/"
+  },
+  "Samira": {
+   "cost": 2,
+   "steps": [
+    "2 items on a Classical, Renegade, or Trickshot champion."
+   ],
+   "condition": "2 items on a Classical, Renegade, or Trickshot champion.",
+   "url": "https://tftraits.com/champions/samira/"
+  },
+  "Seraphine": {
+   "cost": 2,
+   "steps": [
+    "Reroll 4 times before Stage 2 Carousel."
+   ],
+   "condition": "Reroll 4 times before Stage 2 Carousel.",
+   "url": "https://tftraits.com/champions/seraphine/"
+  },
+  "Tristana": {
+   "cost": 2,
+   "steps": [
+    "Get 5 kills with Hyperpop active."
+   ],
+   "condition": "Get 5 kills with Hyperpop active.",
+   "url": "https://tftraits.com/champions/tristana/"
+  },
+  "Evelynn": {
+   "cost": 3,
+   "steps": [
+    "3 unique K/DA or Renegade champions."
+   ],
+   "condition": "3 unique K/DA or Renegade champions.",
+   "url": "https://tftraits.com/champions/evelynn/"
+  },
+  "Tibbers": {
+   "cost": 3,
+   "steps": [
+    "2-star Annie holding 1 item."
+   ],
+   "condition": "2-star Annie holding 1 item.",
+   "url": "https://tftraits.com/champions/tibbers/"
+  },
+  "Alistar": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "A Chain Vest equipped to a Caster or Marksman."
+   ],
+   "condition": "Reach Level 7 → A Chain Vest equipped to a Caster or Marksman.",
+   "url": "https://tftraits.com/champions/alistar/"
+  },
+  "Alune": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "4 unique Heartsteel or Prodigy champions."
+   ],
+   "condition": "Reach Level 7 → 4 unique Heartsteel or Prodigy champions.",
+   "url": "https://tftraits.com/champions/alune/"
+  },
+  "Jinx": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "3 items on an Ionic Spark or Hitmaker champion."
+   ],
+   "condition": "Reach Level 7 → 3 items on an Ionic Spark or Hitmaker champion.",
+   "url": "https://tftraits.com/champions/jinx/"
+  },
+  "Kayle": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "4 unique Pentakill or Swiftstriker champions."
+   ],
+   "condition": "Reach Level 7 → 4 unique Pentakill or Swiftstriker champions.",
+   "url": "https://tftraits.com/champions/kayle/"
+  },
+  "Thresh": {
+   "cost": 4,
+   "steps": [
+    "Enemies spend 275 seconds Captivated by Classical."
+   ],
+   "condition": "Enemies spend 275 seconds Captivated by Classical.",
+   "url": "https://tftraits.com/champions/thresh/"
+  },
+  "Vayne": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "5 unique star levels of Rock or Trickshot."
+   ],
+   "condition": "Reach Level 7 → 5 unique star levels of Rock or Trickshot.",
+   "url": "https://tftraits.com/champions/vayne/"
+  },
+  "Wukong": {
+   "cost": 4,
+   "steps": [
+    "Allies deal 25000 damage while fielding Xayah."
+   ],
+   "condition": "Allies deal 25000 damage while fielding Xayah.",
+   "url": "https://tftraits.com/champions/wukong/"
+  },
+  "Yasuo": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "6 unique star levels of True Damage or Slayer champions."
+   ],
+   "condition": "Reach Level 7 → 6 unique star levels of True Damage or Slayer champions.",
+   "url": "https://tftraits.com/champions/yasuo/"
+  },
+  "Zac": {
+   "cost": 4,
+   "steps": [
+    "Reach Level 7",
+    "5 unique Beach Pop or Juggernaut champions."
+   ],
+   "condition": "Reach Level 7 → 5 unique Beach Pop or Juggernaut champions.",
+   "url": "https://tftraits.com/champions/zac/"
+  },
+  "Akali True Damage": {
+   "cost": 5,
+   "steps": [
+    "Earn 320 True Damage Bling without K/DA Akali unlocked."
+   ],
+   "condition": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
+   "url": "https://tftraits.com/champions/true-damage-akali/"
+  },
+  "Akali KDA": {
+   "cost": 5,
+   "steps": [
+    "12 unique star levels of K/DA without True Damage Akali unlocked."
+   ],
+   "condition": "12 unique star levels of K/DA without True Damage Akali unlocked.",
+   "url": "https://tftraits.com/champions/kda-akali/"
+  },
+  "Aphelios": {
+   "cost": 5,
+   "steps": [
+    "2-star Alune or Yone."
+   ],
+   "condition": "2-star Alune or Yone.",
+   "url": "https://tftraits.com/champions/aphelios/"
+  },
+  "Gwen": {
+   "cost": 5,
+   "steps": [
+    "Ionic Spark fans cheer 250 times."
+   ],
+   "condition": "Ionic Spark fans cheer 250 times.",
+   "url": "https://tftraits.com/champions/gwen/"
+  },
+  "Janna": {
+   "cost": 5,
+   "steps": [
+    "Earn 25 interest while fielding Xayah."
+   ],
+   "condition": "Earn 25 interest while fielding Xayah.",
+   "url": "https://tftraits.com/champions/janna/"
+  },
+  "Lee Sin": {
+   "cost": 5,
+   "steps": [
+    "Deal 40 player damage while fielding Xayah."
+   ],
+   "condition": "Deal 40 player damage while fielding Xayah.",
+   "url": "https://tftraits.com/champions/lee-sin/"
+  },
+  "Mordekaiser": {
+   "cost": 5,
+   "steps": [
+    "9 unique star levels of Pentakill."
+   ],
+   "condition": "9 unique star levels of Pentakill.",
+   "url": "https://tftraits.com/champions/mordekaiser/"
+  },
+  "Pyke": {
+   "cost": 5,
+   "steps": [
+    "Reach Level 7",
+    "Have 85 or more gold at the end of combat."
+   ],
+   "condition": "Reach Level 7 → Have 85 or more gold at the end of combat.",
+   "url": "https://tftraits.com/champions/pyke/"
+  },
+  "Taliyah": {
+   "cost": 5,
+   "steps": [
+    "A champion of each cost starts in a Beach Pop hex."
+   ],
+   "condition": "A champion of each cost starts in a Beach Pop hex.",
+   "url": "https://tftraits.com/champions/taliyah/"
+  },
+  "Teemo": {
+   "cost": 5,
+   "steps": [
+    "Collect 900 Hyperpop Hype."
+   ],
+   "condition": "Collect 900 Hyperpop Hype.",
+   "url": "https://tftraits.com/champions/teemo/"
+  },
+  "Vladimir": {
+   "cost": 5,
+   "steps": [
+    "Reach Level 8",
+    "Only 1 champion in the 2 front rows of the battlefield."
+   ],
+   "condition": "Reach Level 8 → Only 1 champion in the 2 front rows of the battlefield.",
+   "url": "https://tftraits.com/champions/vladimir/"
+  },
+  "Baron Nashor": {
+   "cost": 7,
+   "steps": [
+    "Collect all 5 members of Baron's ensemble.",
+    "Deal 60000 damage with your strongest Malzahar."
+   ],
+   "condition": "Collect all 5 members of Baron's ensemble. → Deal 60000 damage with your strongest Malzahar.",
+   "url": "https://tftraits.com/champions/baron-nashor/"
+  },
+  "Rakan": {
+   "cost": 7,
+   "steps": [
+    "Win 4 combats in a row at Level 8+",
+    "Lose 3 combats in a row at Level 8+"
+   ],
+   "condition": "Win 4 combats in a row at Level 8+ → Lose 3 combats in a row at Level 8+",
+   "url": "https://tftraits.com/champions/rakan/"
+  },
+  "Smeech": {
+   "cost": 7,
+   "steps": [
+    "Reach Level 9",
+    "Activate 9 or more non-unique traits."
+   ],
+   "condition": "Reach Level 9 → Activate 9 or more non-unique traits.",
+   "url": "https://tftraits.com/champions/smeech/"
+  },
+  "Sona": {
+   "cost": 7,
+   "steps": [
+    "Reach Level 10",
+    "Collab champions are inspired 20 times during player combat."
+   ],
+   "condition": "Reach Level 10 → Collab champions are inspired 20 times during player combat.",
+   "url": "https://tftraits.com/champions/sona/"
+  }
+ }
+}

@@ -1,0 +1,1486 @@
+{
+ "traits": [
+  {
+   "name": "8-Bit",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Miss Fortune"
+   ]
+  },
+  {
+   "name": "Beach Pop",
+   "bps": [
+    3,
+    5,
+    7
+   ],
+   "members": [
+    "Ashe",
+    "Graves",
+    "Renekton",
+    "Syndra",
+    "Taliyah",
+    "Taric",
+    "Zac",
+    "Zoe"
+   ]
+  },
+  {
+   "name": "Boy Band",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Rakan"
+   ]
+  },
+  {
+   "name": "Classical",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Jhin",
+    "Katarina",
+    "Nasus",
+    "Renata Glasc",
+    "Samira",
+    "Thresh",
+    "Vladimir"
+   ]
+  },
+  {
+   "name": "Composer",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Malzahar"
+   ]
+  },
+  {
+   "name": "Country",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Alistar"
+   ]
+  },
+  {
+   "name": "Disco",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Nunu"
+   ]
+  },
+  {
+   "name": "EDM",
+   "bps": [
+    2
+   ],
+   "members": [
+    "Jax",
+    "Vi"
+   ]
+  },
+  {
+   "name": "Emo",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Amumu"
+   ]
+  },
+  {
+   "name": "Goth",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Zeri"
+   ]
+  },
+  {
+   "name": "Gu Feng",
+   "bps": [
+    2,
+    3,
+    4
+   ],
+   "members": [
+    "Janna",
+    "Lee Sin",
+    "Wukong",
+    "Xayah"
+   ]
+  },
+  {
+   "name": "Heartsteel",
+   "bps": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "members": [
+    "Alune",
+    "Aphelios",
+    "Ezreal",
+    "KSante",
+    "Kayn",
+    "Sett",
+    "Yone"
+   ]
+  },
+  {
+   "name": "Hyperpop",
+   "bps": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "members": [
+    "Kobuko",
+    "Lulu",
+    "Teemo",
+    "Tristana",
+    "Ziggs"
+   ]
+  },
+  {
+   "name": "Illbeats",
+   "bps": [
+    2,
+    3,
+    4
+   ],
+   "members": [
+    "Braum",
+    "Draven",
+    "Illaoi",
+    "Yuumi"
+   ]
+  },
+  {
+   "name": "Indie",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Seraphine"
+   ]
+  },
+  {
+   "name": "Ionic Spark",
+   "bps": [
+    3,
+    5,
+    7,
+    10
+   ],
+   "members": [
+    "Annie",
+    "Aurora",
+    "Briar",
+    "Elise",
+    "Gwen",
+    "Jinx",
+    "Lux",
+    "Shyvana",
+    "Tibbers",
+    "Yunara"
+   ]
+  },
+  {
+   "name": "Jazz",
+   "bps": [
+    2,
+    3,
+    4
+   ],
+   "members": [
+    "Bard",
+    "Galio",
+    "Lucian",
+    "Smeech"
+   ]
+  },
+  {
+   "name": "KDA",
+   "bps": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    21
+   ],
+   "members": [
+    "Ahri",
+    "Akali KDA",
+    "Evelynn",
+    "Gragas",
+    "Kaisa",
+    "Leona",
+    "Lillia",
+    "Neeko"
+   ]
+  },
+  {
+   "name": "Mariachi",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Nidalee"
+   ]
+  },
+  {
+   "name": "One Monster Band",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Baron Nashor"
+   ]
+  },
+  {
+   "name": "Pentakill",
+   "bps": [
+    3,
+    5,
+    7
+   ],
+   "members": [
+    "Gnar",
+    "Karthus",
+    "Kayle",
+    "Mordekaiser",
+    "Olaf",
+    "Viego",
+    "Yorick"
+   ]
+  },
+  {
+   "name": "Producer",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Sona"
+   ]
+  },
+  {
+   "name": "R&B",
+   "bps": [
+    1,
+    2
+   ],
+   "members": [
+    "Mel",
+    "Rell"
+   ]
+  },
+  {
+   "name": "Record Mogul",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Dr Mundo"
+   ]
+  },
+  {
+   "name": "Rock",
+   "bps": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "members": [
+    "Camille",
+    "Locke",
+    "Olaf",
+    "Pyke",
+    "Swain",
+    "Varus",
+    "Vayne"
+   ]
+  },
+  {
+   "name": "Synthwave",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Garen"
+   ]
+  },
+  {
+   "name": "Tango",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Twisted Fate"
+   ]
+  },
+  {
+   "name": "True Damage",
+   "bps": [
+    3,
+    5,
+    7
+   ],
+   "members": [
+    "Akali True Damage",
+    "Ekko",
+    "Kennen",
+    "Qiyana",
+    "Senna",
+    "Yasuo"
+   ]
+  },
+  {
+   "name": "Arcanist",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Annie",
+    "Karthus",
+    "Mel",
+    "Swain",
+    "Vladimir",
+    "Ziggs",
+    "Zoe"
+   ]
+  },
+  {
+   "name": "Beat Master",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Rell"
+   ]
+  },
+  {
+   "name": "Bodyguard",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Jax",
+    "KSante",
+    "Kennen",
+    "Leona",
+    "Lillia",
+    "Nasus",
+    "Tibbers"
+   ]
+  },
+  {
+   "name": "Choreographer",
+   "bps": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "members": [
+    "Ahri",
+    "Garen",
+    "Lulu",
+    "Nidalee",
+    "Rakan",
+    "Renata Glasc",
+    "Syndra",
+    "Viego"
+   ]
+  },
+  {
+   "name": "Collab",
+   "bps": [
+    3,
+    5
+   ],
+   "members": [
+    "Sona"
+   ]
+  },
+  {
+   "name": "Encore",
+   "bps": [
+    2,
+    4
+   ],
+   "members": [
+    "Ezreal",
+    "Jhin",
+    "Lucian",
+    "Neeko",
+    "Taliyah",
+    "Varus",
+    "Yuumi"
+   ]
+  },
+  {
+   "name": "Freestyle",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Akali True Damage"
+   ]
+  },
+  {
+   "name": "Frontman",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Elise",
+    "Galio",
+    "Illaoi",
+    "Kobuko",
+    "Nunu",
+    "Renekton",
+    "Sett",
+    "Shyvana",
+    "Swain",
+    "Thresh"
+   ]
+  },
+  {
+   "name": "Hitmaker",
+   "bps": [
+    2,
+    4
+   ],
+   "members": [
+    "Jinx",
+    "Lucian",
+    "Miss Fortune",
+    "Senna",
+    "Tristana",
+    "Xayah"
+   ]
+  },
+  {
+   "name": "Hype Man",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Teemo"
+   ]
+  },
+  {
+   "name": "Juggernaut",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Annie",
+    "Braum",
+    "Ekko",
+    "Gragas",
+    "Olaf",
+    "Taric",
+    "Vi",
+    "Yorick",
+    "Zac"
+   ]
+  },
+  {
+   "name": "Manager",
+   "bps": [
+    2,
+    3,
+    4
+   ],
+   "members": [
+    "Alune",
+    "Dr Mundo",
+    "Leona"
+   ]
+  },
+  {
+   "name": "Melodic Heart",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Gwen"
+   ]
+  },
+  {
+   "name": "Prodigy",
+   "bps": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "members": [
+    "Alune",
+    "Ekko",
+    "Janna",
+    "Lux",
+    "Malzahar",
+    "Neeko"
+   ]
+  },
+  {
+   "name": "Renegade",
+   "bps": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "members": [
+    "Aurora",
+    "Evelynn",
+    "Graves",
+    "Pyke",
+    "Qiyana",
+    "Samira"
+   ]
+  },
+  {
+   "name": "Slayer",
+   "bps": [
+    2,
+    4,
+    6
+   ],
+   "members": [
+    "Briar",
+    "Camille",
+    "Katarina",
+    "Kayn",
+    "Smeech",
+    "Viego",
+    "Yasuo",
+    "Yone"
+   ]
+  },
+  {
+   "name": "Swiftstriker",
+   "bps": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "members": [
+    "Ashe",
+    "Bard",
+    "Jax",
+    "Kayle",
+    "Locke",
+    "Yunara",
+    "Zeri",
+    "Ziggs"
+   ]
+  },
+  {
+   "name": "Trickshot",
+   "bps": [
+    2,
+    3,
+    4
+   ],
+   "members": [
+    "Draven",
+    "Gnar",
+    "Kaisa",
+    "Samira",
+    "Twisted Fate",
+    "Vayne"
+   ]
+  },
+  {
+   "name": "Windblessed",
+   "bps": [
+    1
+   ],
+   "members": [
+    "Janna"
+   ]
+  }
+ ],
+ "champs": [
+  {
+   "name": "Elise",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Gnar",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Trickshot"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Katarina",
+   "cost": 1,
+   "traits": [
+    "Classical",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Kayn",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Kennen",
+   "cost": 1,
+   "traits": [
+    "True Damage",
+    "Bodyguard"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Kobuko",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Frontman"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Lillia",
+   "cost": 1,
+   "traits": [
+    "KDA",
+    "Bodyguard"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Neeko",
+   "cost": 1,
+   "traits": [
+    "KDA",
+    "Encore",
+    "Prodigy"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Olaf",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Rock",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Sett",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Taric",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Varus",
+   "cost": 1,
+   "traits": [
+    "Rock",
+    "Encore"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Yunara",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Ziggs",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Arcanist",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Zoe",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Arcanist"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Annie",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Arcanist",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Ashe",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Swiftstriker"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Camille",
+   "cost": 2,
+   "traits": [
+    "Rock",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Ezreal",
+   "cost": 2,
+   "traits": [
+    "Heartsteel",
+    "Encore"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Gragas",
+   "cost": 2,
+   "traits": [
+    "KDA",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Illaoi",
+   "cost": 2,
+   "traits": [
+    "Illbeats",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Jax",
+   "cost": 2,
+   "traits": [
+    "EDM",
+    "Bodyguard",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Karthus",
+   "cost": 2,
+   "traits": [
+    "Pentakill",
+    "Arcanist"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Lucian",
+   "cost": 2,
+   "traits": [
+    "Jazz",
+    "Hitmaker",
+    "Encore"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Lulu",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Choreographer"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Lux",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Prodigy"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Nasus",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Bodyguard"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Qiyana",
+   "cost": 2,
+   "traits": [
+    "True Damage",
+    "Renegade"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Renata Glasc",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Choreographer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Renekton",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Samira",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Renegade",
+    "Trickshot"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Seraphine",
+   "cost": 2,
+   "traits": [
+    "Indie"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Tristana",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Hitmaker"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Amumu",
+   "cost": 3,
+   "traits": [
+    "Emo"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Bard",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Braum",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Briar",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Draven",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Trickshot"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Ekko",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Juggernaut",
+    "Prodigy"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Evelynn",
+   "cost": 3,
+   "traits": [
+    "KDA",
+    "Renegade"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Galio",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "KSante",
+   "cost": 3,
+   "traits": [
+    "Heartsteel",
+    "Bodyguard"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Kaisa",
+   "cost": 3,
+   "traits": [
+    "KDA",
+    "Trickshot"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Malzahar",
+   "cost": 3,
+   "traits": [
+    "Composer",
+    "Prodigy"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Senna",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Hitmaker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Swain",
+   "cost": 3,
+   "traits": [
+    "Rock",
+    "Arcanist",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Syndra",
+   "cost": 3,
+   "traits": [
+    "Beach Pop",
+    "Choreographer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Tibbers",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Bodyguard"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Viego",
+   "cost": 3,
+   "traits": [
+    "Pentakill",
+    "Choreographer",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Ahri",
+   "cost": 4,
+   "traits": [
+    "KDA",
+    "Choreographer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Alistar",
+   "cost": 4,
+   "traits": [
+    "Country"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Alune",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Manager",
+    "Prodigy"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Aurora",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Renegade"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Garen",
+   "cost": 4,
+   "traits": [
+    "Synthwave",
+    "Choreographer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Graves",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Renegade"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Jhin",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Encore"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Jinx",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Hitmaker"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Kayle",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Swiftstriker"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Leona",
+   "cost": 4,
+   "traits": [
+    "KDA",
+    "Bodyguard",
+    "Manager"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Locke",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Mel",
+   "cost": 4,
+   "traits": [
+    "R&B",
+    "Arcanist"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Shyvana",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Thresh",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Frontman"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Vayne",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Trickshot"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Wukong",
+   "cost": 4,
+   "traits": [
+    "Gu Feng"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Xayah",
+   "cost": 4,
+   "traits": [
+    "Gu Feng",
+    "Hitmaker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Yasuo",
+   "cost": 4,
+   "traits": [
+    "True Damage",
+    "Slayer"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Yone",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Yorick",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Yuumi",
+   "cost": 4,
+   "traits": [
+    "Illbeats",
+    "Encore"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Zac",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Akali True Damage",
+   "cost": 5,
+   "traits": [
+    "True Damage",
+    "Freestyle"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Akali KDA",
+   "cost": 5,
+   "traits": [
+    "KDA"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Aphelios",
+   "cost": 5,
+   "traits": [
+    "Heartsteel"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Dr Mundo",
+   "cost": 5,
+   "traits": [
+    "Record Mogul",
+    "Manager"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Gwen",
+   "cost": 5,
+   "traits": [
+    "Ionic Spark",
+    "Melodic Heart"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Janna",
+   "cost": 5,
+   "traits": [
+    "Gu Feng",
+    "Windblessed",
+    "Prodigy"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Lee Sin",
+   "cost": 5,
+   "traits": [
+    "Gu Feng"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Miss Fortune",
+   "cost": 5,
+   "traits": [
+    "8-Bit",
+    "Hitmaker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Mordekaiser",
+   "cost": 5,
+   "traits": [
+    "Pentakill"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Nidalee",
+   "cost": 5,
+   "traits": [
+    "Mariachi",
+    "Choreographer"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Nunu",
+   "cost": 5,
+   "traits": [
+    "Disco",
+    "Frontman"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Pyke",
+   "cost": 5,
+   "traits": [
+    "Rock",
+    "Renegade"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Rell",
+   "cost": 5,
+   "traits": [
+    "R&B",
+    "Beat Master"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Taliyah",
+   "cost": 5,
+   "traits": [
+    "Beach Pop",
+    "Encore"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Teemo",
+   "cost": 5,
+   "traits": [
+    "Hyperpop",
+    "Hype Man"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Twisted Fate",
+   "cost": 5,
+   "traits": [
+    "Tango",
+    "Trickshot"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Vi",
+   "cost": 5,
+   "traits": [
+    "EDM",
+    "Juggernaut"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Vladimir",
+   "cost": 5,
+   "traits": [
+    "Classical",
+    "Arcanist"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Zeri",
+   "cost": 5,
+   "traits": [
+    "Goth",
+    "Swiftstriker"
+   ],
+   "unlock": false
+  },
+  {
+   "name": "Baron Nashor",
+   "cost": 7,
+   "traits": [
+    "One Monster Band"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Rakan",
+   "cost": 7,
+   "traits": [
+    "Boy Band",
+    "Choreographer"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Smeech",
+   "cost": 7,
+   "traits": [
+    "Jazz",
+    "Slayer"
+   ],
+   "unlock": true
+  },
+  {
+   "name": "Sona",
+   "cost": 7,
+   "traits": [
+    "Producer",
+    "Collab"
+   ],
+   "unlock": true
+  }
+ ]
+}

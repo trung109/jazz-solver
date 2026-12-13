@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jazz trait solver</title>
+<meta name="claude:search" content="A Teamfight Tactics Set 19 team builder that finds the Jazz board with the biggest Jazz bonus, solved exactly with a constraint solver. Pick level 7 to 10, any number of Tactician's Crowns, emblems and champions to include or exclude, and weigh boards by shop odds. Tells you which emblem to craft from a spare Spatula or Frying Pan. Compares Jazz 2, 3 and 4 side by side. Wine and brass jazz-club styling with cost-coloured champion tiles, like a TFT team planner or trait optimizer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#faf5f2,#160910);--panel:light-dark(#fff,#22101a);
+  --ink:light-dark(#25101b,#f7ecf1);--mute:light-dark(#6c5360,#c4aab7);--line:light-dark(#e8d9de,#3e2433);
+  --wine:#4f1033;--sel:light-dark(#4f1033,#f0b94e);--on-sel:light-dark(#fff,#1c0a13);
+  --brass:light-dark(#8a5600,#f0b94e);--brass-bg:light-dark(#fcefd3,#3b2910);
+  --c1:#76808f;--c2:#1b9654;--c3:#2a72d8;--c4:#9c3ccf;--c5:#c98b0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+header{background:var(--wine);color:#fbeef4;padding:clamp(22px,3vw,40px) max(4vw,16px)}
+header div{max-width:1320px;margin:0 auto}
+h1{font-size:clamp(36px,5vw,52px)}
+header p{margin:.5em 0 0;max-width:72ch;color:#f1d7e3}
+main{max-width:1320px;margin:0 auto;padding:24px max(4vw,16px) 96px}
+.layout{display:grid;gap:20px;grid-template-areas:"set" "res" "pick" "more"}
+.set{grid-area:set}.res{grid-area:res}.pick{grid-area:pick}.more{grid-area:more}
+@media(min-width:1040px){
+  .layout{grid-template-columns:minmax(0,440px) minmax(0,1fr);grid-template-areas:"set res" "pick res" "more res";align-items:start}
+  .res{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+  main{padding-bottom:48px}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+h2{font-size:30px;margin-bottom:12px}
+h3{font-size:16px;margin:18px 0 8px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend{font-weight:600;margin-bottom:6px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts label{position:relative}
+.opts input,.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-weight:600;background:var(--bg)}
+.opts input:checked+span{background:var(--sel);color:var(--on-sel);border-color:var(--sel)}
+input:focus-visible+span,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.sw{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;margin:0 0 6px;font-weight:600;position:relative}
+.sw .t{width:46px;height:28px;border-radius:14px;background:var(--line);position:relative;flex:none}
+.sw .t::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff}
+.sw input:checked+.t{background:var(--sel)}
+.sw input:checked+.t::after{left:21px}
+@media(prefers-reduced-motion:no-preference){.sw .t::after{transition:left .15s}}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 0}
+button,select,input{font:inherit;font-size:16px;color:var(--ink)}
+button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+select,input[type=search]{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row select{flex:1 1 160px;width:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chip{display:inline-flex;align-items:center;gap:2px;padding:2px 2px 2px 12px;border-radius:999px;background:var(--brass-bg);border:1px solid var(--brass);font-weight:600}
+.chip button{min-height:40px;min-width:40px;padding:0;border:0;background:transparent;border-radius:50%;font-size:20px;line-height:1}
+.status{color:var(--mute);margin:0 0 14px;font-size:15px}
+.err{background:var(--brass-bg);border:1px solid var(--brass);border-radius:12px;padding:14px;margin:0 0 12px}
+.cmp{display:grid;gap:10px;margin:0 0 20px}
+.cr{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 12px;align-items:center}
+.cr b{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:24px;font-weight:800}
+.bar{height:26px;border-radius:7px;background:var(--line);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar .h{background:var(--wine)}
+.bar .a{background:var(--brass)}
+:root[data-theme=dark] .bar .h{background:#c0507f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar .h{background:#c0507f}}
+.cr p{grid-column:2;margin:0;font-size:14px;color:var(--mute)}
+.cr .th,.cr .ta{font-weight:700}
+.cr .th{color:light-dark(var(--wine),#e07aa6)}
+.cr .ta{color:var(--brass)}
+.cr.win b{color:var(--brass)}
+.rank .cr{grid-template-columns:minmax(0,170px) minmax(0,1fr)}
+.rank .cr b{font-family:inherit;font-size:16px;font-weight:700;line-height:1.25}
+.rank .cr b small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+@media(max-width:520px){.rank .cr{grid-template-columns:minmax(0,1fr)}.rank .cr p{grid-column:1}}
+.spare{display:flex;flex-wrap:wrap;gap:4px 24px}
+.spare fieldset{margin:0}
+.spare legend{font-weight:500;font-size:14px;color:var(--mute)}
+.notes b{color:var(--ink)}
+.lines{display:grid;grid-template-columns:auto 110px;gap:8px 12px;align-items:center;margin-top:10px;max-width:300px}
+.lines label{font-size:15px}
+.lines input{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);width:100%}
+.short{color:light-dark(#a3301f,#ff9b85);font-weight:600}
+.board{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--panel);margin-bottom:12px}
+.board.top{border-color:var(--brass);box-shadow:0 0 0 1px var(--brass)}
+.bh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.bh .big{font-size:42px;color:var(--brass)}
+.bh .copy{margin-left:auto}
+.meta{color:var(--mute);font-size:15px}
+.units,.tr{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0}
+.u{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 5px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-weight:600}
+.u small{color:var(--mute);font-weight:500;font-size:13px}
+.cost{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 4px;border-radius:6px;color:#fff;font-size:13px;font-weight:700;flex:none}
+.k1{background:var(--c1)}.k2{background:var(--c2)}.k3{background:var(--c3)}.k4{background:var(--c4)}.k5{background:var(--c5)}
+.k7{background:linear-gradient(135deg,#e2488a,#e8932c,#2f9fd6)}
+.tr li{padding:4px 10px;border-radius:8px;background:var(--brass-bg);font-size:14px;font-weight:600}
+.tr li.j{background:var(--sel);color:var(--on-sel)}
+.tr li.tw{box-shadow:inset 0 0 0 2px var(--brass)}
+.notes{margin:10px 0 0;color:var(--mute);font-size:14px}
+.gives{margin-top:10px;font-size:14px}
+.gives summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.gives ul{margin:0;padding-left:18px}
+.gives li{margin-bottom:4px}
+.ch .how{color:var(--ink);font-style:italic}
+.cg h3{display:flex;gap:8px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:6px}
+.ch{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:60px;padding:8px 10px;text-align:left;width:100%;height:100%}
+.ch small{font-weight:500;font-size:13px;color:var(--mute);line-height:1.3}
+.ch .st{font-size:13px;font-weight:700;color:var(--brass)}
+.ch[data-s=in]{border-color:var(--brass);background:var(--brass-bg);box-shadow:inset 0 0 0 1px var(--brass)}
+.ch[data-s=out] b{text-decoration:line-through}
+.ch[data-s=out],.ch[data-s=off]{opacity:.5}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:4px;text-align:center;font-size:15px}
+td input{width:100%;min-width:44px;min-height:40px;text-align:center;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+td.bad{color:#c0392b;font-weight:700}
+.more ul{padding-left:20px;margin:8px 0 0}
+.more li{margin-bottom:6px}
+.mbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px max(16px,4vw);background:var(--wine);color:#fff;z-index:5;font-weight:600}
+.mbar a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-left:auto}
+.mbar button{background:#fff;color:var(--wine);border-color:#fff}
+.primary{background:var(--sel);color:var(--on-sel);border-color:var(--sel);min-width:140px}
+button:disabled{opacity:.6;cursor:progress}
+@media(min-width:1040px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Jazz trait solver</h1>
+  <p>TFT Set 19, Prismatic Tour. Jazz gives your team Health and Damage Amp for every active trait except uniques, and more per trait at higher Jazz tiers. This finds the board with the biggest total bonus.</p>
+</div></header>
+
+<main>
+<div class="layout">
+
+<section class="panel set" aria-labelledby="h-set">
+  <h2 id="h-set">Your game</h2>
+  <fieldset><legend>Level</legend><div class="opts" id="f-level">
+    <label><input type="radio" name="level" id="lv7" value="7"><span>7</span></label>
+    <label><input type="radio" name="level" id="lv8" value="8"><span>8</span></label>
+    <label><input type="radio" name="level" id="lv9" value="9"><span>9</span></label>
+    <label><input type="radio" name="level" id="lv10" value="10"><span>10</span></label>
+  </div></fieldset>
+  <fieldset style="margin-bottom:4px"><legend>Tactician's Crowns (+1 unit each)</legend><div class="opts">
+    <label><input type="radio" name="crown" id="cr0" value="0"><span>0</span></label>
+    <label><input type="radio" name="crown" id="cr1" value="1"><span>1</span></label>
+    <label><input type="radio" name="crown" id="cr2" value="2"><span>2</span></label>
+    <label><input type="radio" name="crown" id="cr3" value="3"><span>3</span></label>
+  </div></fieldset>
+  <p class="hint" id="boardsize">Pick a level</p>
+
+  <fieldset style="margin-top:16px"><legend>Emblems</legend>
+    <div class="chips" id="emblist"></div>
+    <div class="row"><select id="embsel" aria-label="Emblem to add"></select><button type="button" id="embadd">Add emblem</button></div>
+  </fieldset>
+
+  <fieldset><legend>Spare Spatula and Frying Pan</legend>
+    <div class="spare">
+      <fieldset><legend>Spatula</legend><div class="opts">
+        <label><input type="radio" name="spat" id="sp0" value="0"><span>0</span></label>
+        <label><input type="radio" name="spat" id="sp1" value="1"><span>1</span></label>
+        <label><input type="radio" name="spat" id="sp2" value="2"><span>2</span></label>
+        <label><input type="radio" name="spat" id="sp3" value="3"><span>3</span></label>
+      </div></fieldset>
+      <fieldset><legend>Frying Pan</legend><div class="opts">
+        <label><input type="radio" name="pan" id="pn0" value="0"><span>0</span></label>
+        <label><input type="radio" name="pan" id="pn1" value="1"><span>1</span></label>
+        <label><input type="radio" name="pan" id="pn2" value="2"><span>2</span></label>
+        <label><input type="radio" name="pan" id="pn3" value="3"><span>3</span></label>
+      </div></fieldset>
+    </div>
+    <p class="hint" id="crafthint">The solver picks the emblem each one becomes and ranks every choice.</p>
+    <label class="sw" style="margin-top:8px"><input type="checkbox" id="combine"><span class="t"></span>Also try combining two into a Tactician's item</label>
+    <p class="hint">Crown (two Spatulas), Cape (Spatula + Pan) or Shield (two Pans): +1 unit instead of two emblems.</p>
+  </fieldset>
+
+  <fieldset><legend>Collab this game</legend>
+    <select id="collabsel" aria-label="Collab group this game"></select>
+    <div class="chips" id="collablist" style="margin-top:8px"></div>
+    <div class="row"><select id="collabchamp" aria-label="Champion to add to Collab"></select><button type="button" id="collabadd">Add to Collab</button></div>
+    <p class="hint">Each game one group of champions is Collab, plus Sona. Pick your group, then add or remove champions if yours differs. Collab activates at 3 and 5.</p>
+  </fieldset>
+
+  <fieldset><legend>Jazz at least</legend><div class="opts">
+    <label><input type="radio" name="jazz" id="jz0" value="0"><span>Off</span></label>
+    <label><input type="radio" name="jazz" id="jz2" value="2"><span>2</span></label>
+    <label><input type="radio" name="jazz" id="jz3" value="3"><span>3</span></label>
+    <label><input type="radio" name="jazz" id="jz4" value="4"><span>4</span></label>
+  </div></fieldset>
+
+  <fieldset><legend>Rank boards by</legend><div class="opts">
+    <label><input type="radio" name="goal" id="gl-jazz" value="jazz"><span>Jazz bonus</span></label>
+    <label><input type="radio" name="goal" id="gl-traits" value="traits"><span>Trait count</span></label>
+  </div></fieldset>
+
+  <fieldset><legend>Shop odds weight</legend><div class="opts">
+    <label><input type="radio" name="weight" id="wt-off" value="off"><span>Off</span></label>
+    <label><input type="radio" name="weight" id="wt-low" value="low"><span>Low</span></label>
+    <label><input type="radio" name="weight" id="wt-med" value="med"><span>Medium</span></label>
+    <label><input type="radio" name="weight" id="wt-high" value="high"><span>High</span></label>
+  </div><p class="hint">Favours champions your shop shows often at this level, so a level 7 board avoids 5-costs. Off ranks by the bonus alone.</p></fieldset>
+
+  <fieldset><legend>Team-wide trait bonus</legend><div class="opts">
+    <label><input type="radio" name="team" id="tm-off" value="off"><span>Off</span></label>
+    <label><input type="radio" name="team" id="tm-small" value="small"><span>Small</span></label>
+    <label><input type="radio" name="team" id="tm-med" value="med"><span>Medium</span></label>
+  </div><p class="hint" id="teamhint">Nudges the ranking toward traits that also buff the rest of your team.</p></fieldset>
+
+  <fieldset><legend>Frontline and backline</legend><div class="opts">
+    <label><input type="radio" name="bal" id="bl-off" value="off"><span>Off</span></label>
+    <label><input type="radio" name="bal" id="bl-light" value="light"><span>Light</span></label>
+    <label><input type="radio" name="bal" id="bl-strong" value="strong"><span>Strong</span></label>
+  </div>
+    <div class="lines">
+      <label for="minfront">Frontline at least</label><input type="number" id="minfront" min="0" max="12" step="1" inputmode="numeric">
+      <label for="minback">Backline at least</label><input type="number" id="minback" min="0" max="12" step="1" inputmode="numeric">
+    </div>
+    <p class="hint">Costs score for each unit a board is short. Light: half a trait each. Strong: more than any trait, so short boards only show when nothing else fits. Leave a number empty to use the suggested minimum for your board size. Frontline means tanks, fighters and reapers; backline means carries and casters.</p>
+  </fieldset>
+
+  <label class="sw"><input type="checkbox" id="unlocks"><span class="t"></span>Allow unlock champions</label>
+  <p class="hint">Unlock champions need their quest done before they show up in your shop.</p>
+  <div class="row" style="margin-top:16px"><button type="button" id="solve" class="primary">Solve</button><button type="button" id="reset">Clear choices</button></div>
+  <p class="hint">Starts at level 9, no Jazz minimum, ranked by Jazz bonus, unlock champions allowed, medium shop odds weight, a small team-wide bonus and a light frontline/backline penalty.</p>
+</section>
+
+<section class="res" id="results" aria-labelledby="h-res">
+  <h2 id="h-res">Best boards</h2>
+  <p class="status" id="status" aria-live="polite">Loading champions…</p>
+  <div id="err"></div>
+  <h3 id="craft-h" hidden>What to make from your spares</h3>
+  <p class="hint" id="craft-sum" hidden style="margin:0 0 10px"></p>
+  <div class="cmp rank" id="craft"></div>
+  <h3 id="cmp-h" hidden>Jazz 2 vs 3 vs 4 at your settings</h3>
+  <div class="cmp" id="cmp"></div>
+  <div id="boards"></div>
+</section>
+
+<section class="panel pick" aria-labelledby="h-pick">
+  <h2 id="h-pick">Champions</h2>
+  <p class="hint" style="margin:0 0 10px">Click a champion to cycle: allowed, must include, excluded.</p>
+  <div class="row"><input type="search" id="search" placeholder="Search a champion, trait or role" aria-label="Search champions"><button type="button" id="clearpicks">Clear picks</button></div>
+  <div id="champs"></div>
+</section>
+
+<section class="panel more" aria-labelledby="h-more">
+  <h2 id="h-more">Numbers the solver uses</h2>
+  <h3>Jazz bonus per active trait</h3>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Jazz</th><th scope="col">Health %</th><th scope="col">Damage Amp %</th></tr></thead>
+    <tbody id="jazzbody"></tbody>
+  </table></div>
+  <p class="hint">From tftraits.com's Jazz page, and SeeMeta shows the same. If a patch changes them, type in the new numbers.</p>
+  <div class="row" style="margin-top:8px"><button type="button" id="jazzreset">Reset Jazz values</button></div>
+
+  <h3>Shop odds by level</h3>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Level</th><th scope="col">1g</th><th scope="col">2g</th><th scope="col">3g</th><th scope="col">4g</th><th scope="col">5g</th><th scope="col">Total</th></tr></thead>
+    <tbody id="oddsbody"></tbody>
+  </table></div>
+  <p class="hint">Set 19 odds from tftraits.com. Edit them if a patch changes them.</p>
+  <div class="row" style="margin-top:8px"><button type="button" id="oddsreset">Reset odds</button></div>
+
+  <h3>How boards are scored</h3>
+  <ul>
+    <li>Every active trait counts except one-champion uniques. Heartsteel and R&amp;B aren't uniques: they're active with one champion and they count. Jazz counts itself.</li>
+    <li>Collab counts like any other trait, for Sona plus the champions you set as Collab this game. The 40 possible groups come from tftraits.com (collab_groups.json).</li>
+    <li>Team-wide traits (listed in team_traits.json) each add a tenth of a trait on Small, or a quarter on Medium. That's enough to pick between close boards, not to give up a trait.</li>
+    <li>Trait bonuses and unlock conditions come from tftraits.com (trait_stats.json and unlocks.json, rebuilt by fetch_tftraits.py).</li>
+    <li>Jazz bonus = active traits × the per-trait value of the Jazz tier you reach. "Jazz bonus" ranking adds the Health % and Damage Amp % together.</li>
+    <li>Shop chance = the level's odds for that cost ÷ champions of that cost, over five shop slots. It ignores copies other players hold. 7-costs use the 5-cost odds.</li>
+    <li>An emblem can't go on a champion that already has its trait. Each champion holds one of each emblem, one Tactician's item and three items at most, and emblems and Tactician's items each take one of those slots.</li>
+    <li>Spare Spatulas and Frying Pans become whichever emblem scores best. The solver assumes you have the component, and it only spends one when it helps. "What to make" solves once per emblem with that emblem forced in, plus once keeping them, so every row is the best board for that choice. Recipes come from tftraits.com (emblems.json, rebuilt by fetch_tftraits.py).</li>
+    <li>Frontline and backline come from each champion's role on tftraits.com (roles.json): tanks, fighters and reapers are frontline, carries and casters are backline, and specialists go by attack range. The suggested minimum is 4 frontline and 3 backline at nine units, scaled to your board size. Light takes half a trait off the score per missing unit, Strong three traits.</li>
+    <li>Sona, Baron Nashor and champions with only unique traits never add a counted trait, so they're only placed when you mark them as must include. Baron takes two slots, and Sona's Producer band pick isn't modelled.</li>
+    <li>Champion data comes from the saved TFTactics Set 19 update page. Every trait's champions and breakpoints, and every champion's cost, were checked against tftraits.com and match. Patches may change them.</li>
+  </ul>
+</section>
+
+</div>
+</main>
+<div class="mbar"><span id="mtext">Pick a level</span><a href="#results">See boards</a><button type="button" id="msolve">Solve</button></div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = v => (Math.round(v * 100) / 100).toString();
+const KEY = 'jazz-solver-v2';
+// Starting choices (also what Clear choices goes back to). Only edited shop odds and Jazz values
+// are remembered between visits.
+const DEF = {level:9, crown:0, minJazz:0, goal:'jazz', weight:'med', teamBias:'small', unlocks:true,
+             spat:0, pan:0, combine:false, balance:'light', minFront:null, minBack:null,
+             emblems:{}, picks:{}, collab:[], collabGroup:'', odds:null, jazzValues:null};
+const LABEL = {in:'Must include', out:'Excluded', off:'Unlock off', auto:''};
+let D = null, S = load(), ctrl = null, boards = [], shown = null;
+
+function load(){
+  const s = structuredClone(DEF);
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY));
+    if (v) { s.odds = v.odds || null; s.jazzValues = v.jazzValues || null; }
+  } catch (e) {}
+  return s;
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify({odds:S.odds, jazzValues:S.jazzValues})); } catch (e) {} }
+const odds = () => S.odds || D.odds;
+const jazzValues = () => S.jazzValues || D.jazz;
+
+function setRadio(name, val){ document.querySelectorAll(`input[name=${name}]`).forEach(r => { r.checked = r.value === String(val); }); }
+function boardSize(){
+  const more = S.combine && S.spat + S.pan >= 2 ? `, up to ${S.level + S.crown + Math.floor((S.spat + S.pan) / 2)} if a Tactician's item is worth it` : '';
+  $('#boardsize').textContent = S.level ? `${S.level + S.crown} units on board${more}` : 'Pick a level';
+  const [f, b] = defaultLines(S.level + S.crown);
+  $('#minfront').placeholder = `auto: ${f}`; $('#minback').placeholder = `auto: ${b}`;
+}
+// Same as solver.default_lines: 4 frontline and 3 backline at nine units.
+function defaultLines(board){ return [Math.round(board * 4 / 9), Math.round(board / 3)]; }
+function sync(){
+  setRadio('level', S.level); setRadio('jazz', S.minJazz); setRadio('goal', S.goal); setRadio('weight', S.weight);
+  setRadio('team', S.teamBias); setRadio('spat', S.spat); setRadio('pan', S.pan); $('#combine').checked = S.combine;
+  setRadio('bal', S.balance); $('#minfront').value = S.minFront ?? ''; $('#minback').value = S.minBack ?? '';
+  setRadio('crown', S.crown); $('#unlocks').checked = S.unlocks;
+  boardSize(); renderEmblems(); renderCollab(); renderChamps(); renderOdds(); renderJazz();
+}
+function renderCollab(){
+  $('#collabsel').value = S.collabGroup;
+  $('#collablist').innerHTML = S.collab.length
+    ? S.collab.map(n => `<span class="chip">${esc(n)}<button type="button" data-rmc="${esc(n)}" aria-label="Remove ${esc(n)} from Collab">×</button></span>`).join('')
+    : '<span class="hint">No Collab champions besides Sona.</span>';
+}
+// A champion's traits as shown on its tile, with this game's Collab added.
+function tileTraits(c){
+  return S.collab.includes(c.name) && !c.traits.includes('Collab') ? [...c.traits, 'Collab'] : c.traits;
+}
+// Nothing solves until Solve is pressed; just say whether the boards shown are out of date.
+function changed(){
+  save(); boardSize();
+  $('#status').textContent = shown ? 'Settings changed. Press Solve to update the boards.'
+    : S.level ? 'Press Solve to find boards.' : 'Pick your level, then press Solve.';
+  $('#mtext').textContent = shown ? 'Settings changed' : S.level ? 'Ready to solve' : 'Pick a level';
+}
+function setBusy(on){
+  for (const b of [$('#solve'), $('#msolve')]) { b.disabled = on; b.textContent = on ? 'Solving…' : 'Solve'; }
+  if (on) { $('#status').textContent = 'Solving…'; $('#mtext').textContent = 'Solving…'; }
+}
+
+function renderEmblems(){
+  const list = Object.entries(S.emblems).filter(([, k]) => k > 0);
+  $('#emblist').innerHTML = list.length
+    ? list.map(([t, k]) => `<span class="chip">${esc(t)}${k > 1 ? ' ×' + k : ''}<button type="button" data-rm="${esc(t)}" aria-label="Remove one ${esc(t)} emblem">×</button></span>`).join('')
+    : '<span class="hint">No emblems yet.</span>';
+}
+
+function unlockText(name){ return (D.unlocks && D.unlocks[name] && D.unlocks[name].condition) || ''; }
+// What a trait gives at the tier this count reaches, from trait_stats.json.
+function tierText(trait, n){
+  const st = D.traitStats && D.traitStats[trait];
+  if (!st || !st.tiers.length) return '';
+  const reached = Math.max(0, ...st.tiers.map(x => x.units).filter(u => u <= n));
+  const tiers = st.tiers.filter(x => x.units === reached);
+  const stats = Object.entries((tiers[0] && tiers[0].stats) || {}).map(([k, v]) => `${k} ${v}`).join(', ');
+  return tiers.map(x => x.text).join(' / ') + (stats ? ` (${stats})` : '');
+}
+function roleText(name){
+  const r = D.roles && D.roles[name];
+  return r && r.line ? `${r.role || 'Unknown role'}, ${r.line === 'front' ? 'frontline' : 'backline'}` : '';
+}
+function champState(c){ return S.picks[c.name] || (c.unlock && !S.unlocks ? 'off' : 'auto'); }
+function renderChamps(){
+  const q = $('#search').value.trim().toLowerCase();
+  const html = [1, 2, 3, 4, 5, 7].map(k => {
+    const list = D.champs.filter(c => c.cost === k && (!q || c.name.toLowerCase().includes(q) || roleText(c.name).toLowerCase().includes(q) || tileTraits(c).some(t => t.toLowerCase().includes(q))));
+    if (!list.length) return '';
+    return `<div class="cg"><h3><span class="cost k${k}">${k}</span>${k}-cost</h3><div class="grid">${list.map(c => {
+      const s = champState(c), tag = s === 'off' ? LABEL.off : [c.unlock ? 'Unlock' : '', LABEL[s]].filter(Boolean).join(' · ');
+      const how = unlockText(c.name), role = roleText(c.name);
+      return `<button type="button" class="ch" data-n="${esc(c.name)}" data-s="${s}" aria-label="${esc(c.name)}, ${LABEL[s] || 'allowed'}"><b>${esc(c.name)}</b><small>${esc(tileTraits(c).join(', '))}</small>${role ? `<small>${esc(role)}</small>` : ''}${tag ? `<span class="st">${esc(tag)}</span>` : ''}${how ? `<small class="how">${esc(how)}</small>` : ''}</button>`;
+    }).join('')}</div></div>`;
+  }).join('');
+  $('#champs').innerHTML = html || '<p class="hint">No champion or trait matches that search.</p>';
+}
+
+function renderOdds(){
+  $('#oddsbody').innerHTML = ['7', '8', '9', '10'].map(l => {
+    const r = odds()[l], sum = r.reduce((a, b) => a + b, 0);
+    return `<tr><th scope="row">${l}</th>${r.map((v, i) => `<td><input type="number" min="0" max="100" step="1" inputmode="numeric" id="odds-${l}-${i + 1}" data-l="${l}" data-i="${i}" value="${v}" aria-label="Level ${l}, ${i + 1}-cost odds"></td>`).join('')}<td id="sum-${l}" class="${sum === 100 ? '' : 'bad'}">${sum}%</td></tr>`;
+  }).join('');
+}
+function renderJazz(){
+  $('#jazzbody').innerHTML = ['2', '3', '4'].map(t => `<tr><th scope="row">${t}</th>${jazzValues()[t].map((v, i) => `<td><input type="number" min="0" step="0.05" inputmode="decimal" id="jazz-${t}-${i}" data-t="${t}" data-i="${i}" value="${v}" aria-label="Jazz ${t}, ${i ? 'Damage Amp' : 'Health'} % per trait"></td>`).join('')}</tr>`).join('');
+}
+
+async function solve(){
+  if (!S.level) {
+    $('#status').textContent = 'Pick a level first.'; $('#mtext').textContent = 'Pick a level first';
+    document.querySelector('input[name=level]').focus();
+    return;
+  }
+  if (ctrl) ctrl.abort();
+  ctrl = new AbortController();
+  // Ranking left unpicked means Jazz bonus.
+  const body = {level:S.level, crown:S.crown, minJazz:S.minJazz ?? 0, goal:S.goal || 'jazz', weight:S.weight || 'med',
+                teamBias:S.teamBias || 'small', collab:[...S.collab],
+                spatula:S.spat, pan:S.pan, combine:S.combine,
+                balance:S.balance || 'light', minFront:S.minFront, minBack:S.minBack,
+                unlocks:S.unlocks, emblems:structuredClone(S.emblems), picks:structuredClone(S.picks),
+                odds:odds(), jazzValues:jazzValues(), top:10};
+  setBusy(true);
+  try {
+    const r = await fetch('/solve', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body), signal:ctrl.signal});
+    const out = await r.json();
+    if (out.stale) return;
+    shown = body;
+    if (out.error) return showError(out.error);
+    show(out);
+    if (matchMedia('(max-width:1039px)').matches) $('#results').scrollIntoView({block:'start'});
+  } catch (e) {
+    if (e.name !== 'AbortError') showError('Can’t reach the solver. Start it with “python app.py” and open the address it prints.');
+  } finally {
+    setBusy(false);
+  }
+}
+function showError(msg){
+  $('#err').innerHTML = `<p class="err">${esc(msg)}</p>`;
+  $('#boards').innerHTML = ''; $('#cmp').innerHTML = ''; $('#cmp-h').hidden = true;
+  $('#craft').innerHTML = ''; $('#craft-h').hidden = true; $('#craft-sum').hidden = true;
+  $('#status').textContent = 'No result'; $('#mtext').textContent = 'No board fits';
+}
+function bonusLine(b){ return b.tier ? `+${pct(b.hp)}% Health · +${pct(b.amp)}% Damage Amp` : 'Jazz not active'; }
+const plural = (k, word) => `${k} ${word}${k === 1 ? '' : 's'}`;
+// One thing made from a spare Spatula / Frying Pan, as plain text.
+const madeName = m => m.kind === 'tact' ? m.item : `${m.trait} Emblem`;
+const madeRecipe = m => m.kind === 'tact' ? `${m.recipe.join(' + ')}, +1 unit` : `${m.base} + ${m.component}`;
+function madeNotes(b){
+  const make = b.made.items.map(m => `<b>${esc(madeName(m))}</b>${m.count > 1 ? ' ×' + m.count : ''} (${esc(madeRecipe(m))})` +
+    (m.alts && m.alts.length ? `; same traits with ${m.alts.map(esc).join(' / ')}` : ''));
+  const left = Object.entries(b.made.left).map(([base, k]) => plural(k, base));
+  return [make.length ? 'Make: ' + make.join(' · ') : '',
+          left.length ? `Unused: ${esc(left.join(', '))}. No emblem from it adds a trait to this board.` : ''];
+}
+function spareWords(){
+  return [shown.spatula ? (shown.spatula > 1 ? 'Spatulas' : 'Spatula') : '', shown.pan ? (shown.pan > 1 ? 'Frying Pans' : 'Frying Pan') : '']
+    .filter(Boolean).join(' and ');
+}
+// Best board for each thing the spares can become, from the solver's one-solve-per-option ranking.
+function renderCrafts(rows){
+  const on = !!(rows && rows.length);
+  $('#craft-h').hidden = !on; $('#craft-sum').hidden = !on;
+  if (!on) { $('#craft').innerHTML = ''; return; }
+  const words = spareWords(), byTraits = shown.goal === 'traits';
+  $('#craft-h').textContent = `What to make from your ${words}`;
+  const metric = b => b ? (byTraits ? b.traits : b.hp + b.amp) : -1;
+  const keep = rows.find(r => r.kind === 'keep'), k = keep && keep.board, top = rows[0];
+  const max = Math.max(1e-9, ...rows.map(r => metric(r.board)));
+  const better = top.board && k && metric(top.board) > metric(k) + 1e-9;
+  const label = r => r.kind === 'craft' ? `${esc(r.name)} Emblem<small>${esc(r.base)} + ${esc(r.component)}</small>`
+    : r.kind === 'tact' ? `${esc(r.name)}<small>${esc(r.recipe.join(' + '))}, +1 unit</small>`
+    : `Keep them<small>make nothing</small>`;
+  const gainText = b => {
+    if (!k) return '';
+    const d = b.traits - k.traits, dh = b.hp - k.hp, da = b.amp - k.amp;
+    if (d <= 0 && dh <= 1e-9 && da <= 1e-9) return 'no gain over keeping them';
+    return [d > 0 ? `+${plural(d, 'trait')}` : '', dh > 1e-9 || da > 1e-9 ? `+${pct(dh)}% Health, +${pct(da)}% Damage Amp` : ''].filter(Boolean).join(', ') + ' over keeping them';
+  };
+  const name = r => r.kind === 'craft' ? `${r.name} Emblem` : r.name;
+  const ties = rows.filter(r => r.kind !== 'keep' && r.board && Math.abs(metric(r.board) - metric(top.board)) < 1e-9);
+  $('#craft-sum').textContent = !k ? '' : better
+    ? (ties.length > 1 ? `${ties.length} choices tie for best, ${gainText(top.board)}: ${ties.map(name).join(', ')}.`
+                       : `Best: ${name(top)}, ${gainText(top.board)}.`) +
+      ' Ties are ordered by team-wide traits, then shop odds. Each row is the best board with that item.'
+    : `Your ${words} can’t add a trait at these settings: every choice tops out at ${k.traits} traits. The order comes from team-wide traits and shop odds.`;
+  const SHOW = 5;
+  const html = rows.map(r => {
+    const b = r.board;
+    if (!b) return `<div class="cr"><b>${label(r)}</b><div class="bar"></div><p>No board fits with this.</p></div>`;
+    const win = better && r.kind !== 'keep' && Math.abs(metric(b) - metric(top.board)) < 1e-9;
+    const bar = byTraits
+      ? `<i class="a" style="width:${b.traits / max * 100}%"></i>`
+      : `<i class="h" style="width:${b.hp / max * 100}%"></i><i class="a" style="width:${b.amp / max * 100}%"></i>`;
+    const gain = r.kind === 'keep' ? '' : ` · ${gainText(b)}`;
+    return `<div class="cr${win ? ' win' : ''}"><b>${label(r)}</b><div class="bar" role="img" aria-label="${b.traits} traits, ${esc(bonusLine(b))}">${bar}</div><p>${b.traits} traits · Jazz ${b.jazz} · <span class="th">+${pct(b.hp)}% Health</span> · <span class="ta">+${pct(b.amp)}% Damage Amp</span>${esc(gain)}<br>${b.units.map(u => esc(u.name)).join(', ')}</p></div>`;
+  });
+  $('#craft').innerHTML = html.slice(0, SHOW).join('') + (html.length > SHOW
+    ? `<details class="gives"><summary>All ${rows.length} choices</summary><div class="cmp rank">${html.slice(SHOW).join('')}</div></details>` : '');
+}
+function show(out){
+  boards = out.boards;
+  $('#err').innerHTML = '';
+  const b0 = boards[0];
+  const slots = b0.size > out.board ? `${out.board} slots (${b0.size} with a Tactician's item)` : `${out.board} slots`;
+  $('#status').textContent = `${boards.length} boards for ${slots} in ${(out.ms / 1000).toFixed(1)} s. ${b0.proven ? 'The top board is proven best.' : 'Hit the time limit, so the top board is the best found.'}`;
+  $('#mtext').textContent = `Best: Jazz ${b0.tier || 0}, ${b0.traits} traits`;
+  renderCrafts(out.crafts);
+
+  const rows = out.compare, max = Math.max(1, ...rows.map(r => r.board ? r.board.hp + r.board.amp : 0));
+  const best = Math.max(...rows.map(r => r.board ? r.board.hp + r.board.amp : 0));
+  $('#cmp-h').hidden = false;
+  $('#cmp').innerHTML = rows.map(r => {
+    const b = r.board;
+    if (!b) return `<div class="cr"><b>Jazz ${r.tier}</b><div class="bar"></div><p>Not reachable with these champions and emblems.</p></div>`;
+    const win = b.hp + b.amp === best;
+    return `<div class="cr${win ? ' win' : ''}"><b>Jazz ${r.tier}</b><div class="bar" role="img" aria-label="${esc(bonusLine(b))}"><i class="h" style="width:${b.hp / max * 50}%"></i><i class="a" style="width:${b.amp / max * 50}%"></i></div><p>${b.traits} traits · <span class="th">+${pct(b.hp)}% Health</span> · <span class="ta">+${pct(b.amp)}% Damage Amp</span>${win ? ' · biggest bonus' : ''}<br>${b.units.map(u => esc(u.name)).join(', ')}</p></div>`;
+  }).join('');
+
+  $('#boards').innerHTML = boards.map((b, i) => {
+    const units = b.units.map(u => `<li class="u" title="${u.line ? (u.line === 'front' ? 'Frontline' : 'Backline') + ' · ' : ''}${(u.chance * 100).toFixed(1)}% chance to see in one shop"><span class="cost k${u.cost}">${u.cost}</span>${esc(u.name)}${u.unlock ? ' <small>unlock</small>' : ''}${u.locked ? ' <small>picked</small>' : ''}</li>`).join('');
+    const tr = b.active.map(a => `<li class="${a.t === 'Jazz' ? 'j' : ''}${b.team.includes(a.t) ? ' tw' : ''}" title="${esc(tierText(a.t, a.n))}">${esc(a.t)} ${a.n}</li>`).join('');
+    const gives = b.active.map(a => `<li><b>${esc(a.t)} ${a.n}:</b> ${esc(tierText(a.t, a.n) || 'no tier text on file')}</li>`).join('');
+    const toUnlock = b.units.filter(u => u.unlock).map(u => `${esc(u.name)}: ${esc(unlockText(u.name) || 'condition not on file')}`);
+    const lineShort = [b.front < b.minFront ? `frontline ${b.front} of ${b.minFront}` : '', b.back < b.minBack ? `backline ${b.back} of ${b.minBack}` : ''].filter(Boolean);
+    const notes = [
+      lineShort.length ? `<span class="short">Short: ${lineShort.join(', ')}</span>` : '',
+      ...madeNotes(b),
+      b.team.length ? `${b.team.length} team-wide traits (outlined): ${b.team.map(esc).join(', ')}` : '',
+      toUnlock.length ? 'To unlock: ' + toUnlock.join(' · ') : '',
+      b.near.length ? 'One short: ' + b.near.map(n => `${esc(n.t)} ${n.n}/${n.need}`).join(', ') : '',
+      Object.entries(b.emblemsNotOn).map(([t, ns]) => ns.length ? `${esc(t)} emblem not on ${ns.map(esc).join(', ')}` : `${esc(t)} emblem on anyone`).join(' · '),
+      b.swaps.length ? 'Same traits: ' + b.swaps.map(s => `${esc(s.from)} ↔ ${s.to.map(esc).join(' / ')}`).join(', ') : '',
+    ].filter(Boolean).map(t => `<p class="notes">${t}</p>`).join('');
+    return `<article class="board${i ? '' : ' top'}"><div class="bh"><span class="big">${b.traits}</span><span>active traits · Jazz ${b.jazz}</span><span class="meta">${esc(bonusLine(b))} · ${b.front} frontline, ${b.back} backline · ${b.gold} gold · ${(b.shop * 100).toFixed(1)}% average shop chance</span><button type="button" class="copy" data-i="${i}">Copy</button></div><ul class="units">${units}</ul><ul class="tr">${tr}</ul>${notes}<details class="gives"><summary>What these traits give</summary><ul>${gives}</ul></details></article>`;
+  }).join('');
+}
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.name === 'level') S.level = +t.value;
+  else if (t.name === 'jazz') S.minJazz = +t.value;
+  else if (t.name === 'goal') S.goal = t.value;
+  else if (t.name === 'weight') S.weight = t.value;
+  else if (t.name === 'team') S.teamBias = t.value;
+  else if (t.id === 'collabsel') {
+    S.collabGroup = t.value;
+    S.collab = t.value ? [...D.collabGroups[t.value]] : [];
+    renderCollab(); renderChamps();
+  }
+  else if (t.name === 'crown') S.crown = +t.value;
+  else if (t.name === 'spat') S.spat = +t.value;
+  else if (t.name === 'pan') S.pan = +t.value;
+  else if (t.id === 'combine') S.combine = t.checked;
+  else if (t.name === 'bal') S.balance = t.value;
+  else if (t.id === 'minfront' || t.id === 'minback') {
+    const v = t.value === '' ? null : Math.max(0, Math.min(12, Math.round(+t.value) || 0));
+    if (t.id === 'minfront') S.minFront = v; else S.minBack = v;
+  }
+  else if (t.id === 'unlocks') { S.unlocks = t.checked; renderChamps(); }
+  else if (t.dataset.l) {
+    S.odds = structuredClone(odds());
+    S.odds[t.dataset.l][+t.dataset.i] = Math.max(0, Math.min(100, +t.value || 0));
+    const sum = S.odds[t.dataset.l].reduce((a, b) => a + b, 0), cell = $('#sum-' + t.dataset.l);
+    cell.textContent = sum + '%'; cell.className = sum === 100 ? '' : 'bad';
+  } else if (t.dataset.t) {
+    S.jazzValues = structuredClone(jazzValues());
+    S.jazzValues[t.dataset.t][+t.dataset.i] = Math.max(0, +t.value || 0);
+  } else return;
+  changed();
+});
+$('#emblist').addEventListener('click', e => {
+  const t = e.target.closest('[data-rm]')?.dataset.rm;
+  if (!t) return;
+  S.emblems[t]--; if (S.emblems[t] <= 0) delete S.emblems[t];
+  renderEmblems(); changed();
+});
+$('#embadd').addEventListener('click', () => {
+  const t = $('#embsel').value;
+  if (!t) return $('#embsel').focus();
+  S.emblems[t] = (S.emblems[t] || 0) + 1;
+  renderEmblems(); changed();
+});
+// Editing the list by hand makes it a custom list, not one of the known groups.
+function collabEdited(){ S.collabGroup = ''; renderCollab(); renderChamps(); changed(); }
+$('#collabadd').addEventListener('click', () => {
+  const n = $('#collabchamp').value;
+  if (!n) return $('#collabchamp').focus();
+  if (!S.collab.includes(n)) S.collab.push(n);
+  collabEdited();
+});
+$('#collablist').addEventListener('click', e => {
+  const n = e.target.closest('[data-rmc]')?.dataset.rmc;
+  if (!n) return;
+  S.collab = S.collab.filter(x => x !== n);
+  collabEdited();
+});
+$('#champs').addEventListener('click', e => {
+  const b = e.target.closest('.ch');
+  if (!b) return;
+  const n = b.dataset.n, cur = S.picks[n];
+  if (!cur) S.picks[n] = 'in'; else if (cur === 'in') S.picks[n] = 'out'; else delete S.picks[n];
+  renderChamps(); changed();
+  document.querySelector(`.ch[data-n="${CSS.escape(n)}"]`)?.focus();
+});
+$('#search').addEventListener('input', renderChamps);
+$('#clearpicks').addEventListener('click', () => { S.picks = {}; renderChamps(); changed(); });
+$('#oddsreset').addEventListener('click', () => { S.odds = null; renderOdds(); changed(); });
+$('#jazzreset').addEventListener('click', () => { S.jazzValues = null; renderJazz(); changed(); });
+$('#reset').addEventListener('click', () => {
+  S = Object.assign(structuredClone(DEF), {odds:S.odds, jazzValues:S.jazzValues});
+  $('#search').value = ''; sync(); changed();
+});
+$('#solve').addEventListener('click', solve);
+$('#msolve').addEventListener('click', solve);
+$('#boards').addEventListener('click', async e => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  const b = boards[+btn.dataset.i];
+  const crowns = shown.crown ? ` + ${shown.crown} Crown${shown.crown > 1 ? 's' : ''}` : '';
+  const text = `Level ${shown.level}${crowns}: ${b.units.map(u => u.name).join(', ')}\n` +
+               `${b.traits} active traits, Jazz ${b.jazz} (${bonusLine(b)}), ${b.front} frontline, ${b.back} backline\n` +
+               `Traits: ${b.active.map(a => `${a.t} ${a.n}`).join(', ')}\n` +
+               `Emblems: ${Object.entries(shown.emblems).map(([t, k]) => k > 1 ? `${t} ×${k}` : t).join(', ') || 'none'}` +
+               (b.made.items.length ? `\nMake: ${b.made.items.map(m => `${madeName(m)}${m.count > 1 ? ' ×' + m.count : ''} (${madeRecipe(m)})`).join(', ')}` : '');
+  try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; }
+  catch (err) { btn.textContent = 'Copy failed'; }
+  setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
+});
+
+(async () => {
+  try {
+    D = await (await fetch('/data')).json();
+  } catch (e) {
+    $('#status').textContent = 'Can’t reach the solver. Start it with “python app.py” and open the address it prints.';
+    return;
+  }
+  $('#teamhint').textContent = `Nudges the ranking toward traits that also buff the rest of your team: ${Object.keys(D.teamTraits || {}).join(', ')}.`;
+  const craft = D.craft || {}, craftable = new Set(Object.values(craft).flatMap(Object.keys));
+  $('#crafthint').textContent = craftable.size
+    ? `The solver picks the emblem each one becomes and ranks every choice. ` +
+      Object.entries(craft).map(([b, ts]) => `${b} makes ${Object.keys(ts).join(', ')}.`).join(' ') +
+      (D.uncraftable && D.uncraftable.length ? ` ${D.uncraftable.join(', ')} emblems can’t be crafted.` : '')
+    : 'Emblem recipes are missing. Run “python fetch_tftraits.py emblems” to fetch them.';
+  $('#embsel').innerHTML = '<option value="" selected>Choose an emblem</option>' +
+    [...D.countable].filter(t => t !== 'Collab').sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  $('#collabsel').innerHTML = '<option value="">No group, or my own list</option>' +
+    Object.entries(D.collabGroups || {}).map(([g, ns]) => `<option value="${esc(g)}">Group ${esc(g)}: ${esc(ns.join(', '))}</option>`).join('');
+  $('#collabchamp').innerHTML = '<option value="" selected>Choose a champion</option>' +
+    D.champs.filter(c => !c.traits.includes('Collab')).map(c => c.name).sort()
+      .map(n => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
+  sync();
+  changed();
+})();
+}
+</script>
+</body>
+</html>
